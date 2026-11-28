@@ -1,10 +1,11 @@
-<!doctype html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Glowbies-Adventskalender</title></head><body>
 <!DOCTYPE html>
 <html lang="de">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glowbies-Adventskalender</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE: warm, witzig, ein bisschen chaotisch – wie die WG von L und M im Dezember
    IDEA: das Puppenhaus der beiden als Adventskalender, jedes Fenster ein Türchen
@@ -18,16 +19,16 @@ body{margin:0;background:radial-gradient(120% 70% at 50% 0%,var(--bg2),var(--bg)
 h1{font:700 clamp(30px,6vw,48px)/1.05 Fredoka,sans-serif;margin:0 0 6px;text-wrap:balance}
 h1 span{color:var(--glow);text-shadow:0 0 18px rgba(141,255,110,.55)}
 .sub{color:var(--soft);margin:0 0 18px;font-size:16px}
-.house{position:relative;margin-top:8px}.ice{position:absolute;left:3%;right:3%;top:-2px;height:14px;z-index:3;background:radial-gradient(circle at 50% 0,#eef6ff 0 5px,transparent 6px) 0 0/22px 14px repeat-x;filter:drop-shadow(0 1px 0 rgba(0,0,0,.12))}.smoke{position:absolute;left:76.4%;top:4%;width:14px;height:14px;border-radius:50%;background:#dfe6f7;opacity:0;animation:smoke 5s ease-out infinite;pointer-events:none}.smoke:nth-child(2){animation-delay:-1.7s}.smoke:nth-child(3){animation-delay:-3.4s}@keyframes smoke{0%{transform:translate(0,0) scale(.5);opacity:0}15%{opacity:.6}100%{transform:translate(16px,-42px) scale(1.7);opacity:0}}.moon{border:0;padding:0;cursor:pointer;position:absolute;right:max(4vw,12px);top:18px;width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 38% 35%,#fffbe6,#ffe9a8 60%,#e8c76a);box-shadow:0 0 30px 8px rgba(255,233,168,.35);z-index:0}.moon::after{content:"";position:absolute;left:30%;top:52%;width:9px;height:7px;border-radius:50%;background:rgba(200,160,70,.35);box-shadow:14px -16px 0 -1px rgba(200,160,70,.3)}.moon .mlid{position:absolute;left:24%;top:30%;width:14px;height:3px;border-radius:2px;background:#b58d3a;opacity:0}.moon.wink .mlid{opacity:1}.moon.wink::after{opacity:0}.chim{position:absolute;left:73%;top:8%;width:9%;height:22%;border:0;background:transparent;cursor:pointer;z-index:4;padding:0}.pop{position:absolute;left:73.5%;top:0;width:44px;height:44px;z-index:3;pointer-events:none;animation:pop 1.4s cubic-bezier(.3,1.4,.5,1) forwards}@keyframes pop{0%{transform:translateY(30px) scale(.4)}35%{transform:translateY(-60px) scale(1) rotate(-10deg)}70%{transform:translateY(-46px) rotate(10deg)}100%{transform:translateY(40px) scale(.5);opacity:0}}.hh{position:absolute;width:26px;height:26px;border:0;padding:0;background:transparent;cursor:pointer;z-index:5;animation:hwig 2.4s ease-in-out infinite}.hh svg{width:100%;height:100%;display:block}@keyframes hwig{50%{transform:rotate(12deg)}}.hh.got{animation:hgot .7s forwards}@keyframes hgot{50%{transform:scale(1.8) rotate(-20deg)}to{transform:scale(0);opacity:0}}.hcount{font:600 14px Nunito,sans-serif;color:var(--soft);margin-top:4px}.ball{position:fixed;z-index:30;width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#dfe8fb);pointer-events:none;animation:throw .6s cubic-bezier(.4,0,.6,1) forwards}@keyframes throw{to{transform:translate(var(--x),var(--y)) scale(4);opacity:.95}}.splat{position:fixed;top:0;right:0;bottom:0;left:0;z-index:31;pointer-events:none;background:radial-gradient(circle at 50% 45%,rgba(255,255,255,.95) 0 70px,rgba(255,255,255,.7) 71px 90px,transparent 92px),radial-gradient(circle at 38% 38%,#fff 0 22px,transparent 23px),radial-gradient(circle at 64% 54%,#fff 0 26px,transparent 27px);animation:splat 1.6s ease-in forwards}@keyframes splat{0%,50%{opacity:1}100%{opacity:0;transform:translateY(40px)}}.bank{cursor:pointer;display:block;width:100%;height:auto;margin-top:-12px;position:relative;z-index:2}.twk{position:fixed;width:3px;height:3px;border-radius:50%;background:#fff;z-index:0;animation:twk 3s ease-in-out infinite;pointer-events:none}@keyframes twk{50%{opacity:.15}}.burst{position:fixed;width:9px;height:9px;pointer-events:none;z-index:25;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);animation:burst .8s ease-out forwards}@keyframes burst{to{transform:translate(var(--x),var(--y)) rotate(180deg) scale(.4);opacity:0}}.card .pic .bob{animation:bob 3.2s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-2.5px)}}
+.house{position:relative;margin-top:8px}.ice{position:absolute;left:3%;right:3%;top:-2px;height:14px;z-index:3;background:radial-gradient(circle at 50% 0,#eef6ff 0 5px,transparent 6px) 0 0/22px 14px repeat-x;filter:drop-shadow(0 1px 0 rgba(0,0,0,.12))}.smoke{position:absolute;left:76.4%;top:4%;width:14px;height:14px;border-radius:50%;background:#dfe6f7;opacity:0;animation:smoke 5s ease-out infinite;pointer-events:none}.smoke:nth-child(2){animation-delay:-1.7s}.smoke:nth-child(3){animation-delay:-3.4s}@keyframes smoke{0%{transform:translate(0,0) scale(.5);opacity:0}15%{opacity:.6}100%{transform:translate(16px,-42px) scale(1.7);opacity:0}}.moon{border:0;padding:0;cursor:pointer;position:absolute;right:max(4vw,12px);top:18px;width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 38% 35%,#fffbe6,#ffe9a8 60%,#e8c76a);box-shadow:0 0 30px 8px rgba(255,233,168,.35);z-index:0}.moon::after{content:"";position:absolute;left:30%;top:52%;width:9px;height:7px;border-radius:50%;background:rgba(200,160,70,.35);box-shadow:14px -16px 0 -1px rgba(200,160,70,.3)}.moon .mlid{position:absolute;left:24%;top:30%;width:14px;height:3px;border-radius:2px;background:#b58d3a;opacity:0}.moon.wink .mlid{opacity:1}.moon.wink::after{opacity:0}.chim{position:absolute;left:73%;top:8%;width:9%;height:22%;border:0;background:transparent;cursor:pointer;z-index:4;padding:0}.pop{position:absolute;left:73.5%;top:0;width:44px;height:44px;z-index:3;pointer-events:none;animation:pop 1.4s cubic-bezier(.3,1.4,.5,1) forwards}@keyframes pop{0%{transform:translateY(30px) scale(.4)}35%{transform:translateY(-60px) scale(1) rotate(-10deg)}70%{transform:translateY(-46px) rotate(10deg)}100%{transform:translateY(40px) scale(.5);opacity:0}}.hh{position:absolute;width:26px;height:26px;border:0;padding:0;background:transparent;cursor:pointer;z-index:5;animation:hwig 2.4s ease-in-out infinite}.hh svg{width:100%;height:100%;display:block}@keyframes hwig{50%{transform:rotate(12deg)}}.hh.got{animation:hgot .7s forwards}@keyframes hgot{50%{transform:scale(1.8) rotate(-20deg)}to{transform:scale(0);opacity:0}}.hcount{font:600 14px Nunito,sans-serif;color:var(--soft);margin-top:4px}.ball{position:fixed;z-index:30;width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#dfe8fb);pointer-events:none;animation:throw .6s cubic-bezier(.4,0,.6,1) forwards}@keyframes throw{to{transform:translate(var(--x),var(--y)) scale(4);opacity:.95}}.splat{position:fixed;inset:0;z-index:31;pointer-events:none;background:radial-gradient(circle at 50% 45%,rgba(255,255,255,.95) 0 70px,rgba(255,255,255,.7) 71px 90px,transparent 92px),radial-gradient(circle at 38% 38%,#fff 0 22px,transparent 23px),radial-gradient(circle at 64% 54%,#fff 0 26px,transparent 27px);animation:splat 1.6s ease-in forwards}@keyframes splat{0%,50%{opacity:1}100%{opacity:0;transform:translateY(40px)}}.bank{cursor:pointer;display:block;width:100%;height:auto;margin-top:-12px;position:relative;z-index:2}.twk{position:fixed;width:3px;height:3px;border-radius:50%;background:#fff;z-index:0;animation:twk 3s ease-in-out infinite;pointer-events:none}@keyframes twk{50%{opacity:.15}}.burst{position:fixed;width:9px;height:9px;pointer-events:none;z-index:25;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);animation:burst .8s ease-out forwards}@keyframes burst{to{transform:translate(var(--x),var(--y)) rotate(180deg) scale(.4);opacity:0}}.card .pic .bob{animation:bob 3.2s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-2.5px)}}
 .roof{display:block;width:100%;height:auto;margin-bottom:-4px}
 .front{position:relative;background:repeating-linear-gradient(0deg,rgba(120,80,40,.09) 0 2px,transparent 2px 34px),linear-gradient(#f6e8cc,#e5cea2);border-radius:0 0 14px 14px;padding:clamp(10px,2.4vw,22px);box-shadow:0 30px 60px -20px rgba(0,0,0,.6),inset 0 -8px 0 rgba(0,0,0,.08)}
 .grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(8px,1.6vw,14px)}
 @media(max-width:600px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .door{position:relative;aspect-ratio:3/4;border:0;padding:0;background:#1a2550;border-radius:12px;cursor:pointer;perspective:700px;box-shadow:0 0 0 3px #f8ecd2,0 0 0 6px #c9a46e,0 6px 0 5px #8a6a3d,0 12px 18px 4px rgba(40,20,0,.35);font:inherit;color:inherit;transition:transform .15s}.door:active{transform:translateY(2px)}
 .door:focus-visible{outline:3px solid var(--glow);outline-offset:3px}
-.inside{position:absolute;top:0;right:0;bottom:0;left:0;border-radius:12px;overflow:hidden;background:radial-gradient(circle at 50% 60%,#2b3f84,#121c44);box-shadow:inset 0 6px 12px rgba(0,0,0,.55)}.inside::before{content:"";position:absolute;top:0;right:0;bottom:0;left:0;box-shadow:inset 0 0 0 2px rgba(0,0,0,.3),inset 8px 0 14px rgba(0,0,0,.35);border-radius:12px;pointer-events:none;z-index:1}
+.inside{position:absolute;inset:0;border-radius:12px;overflow:hidden;background:radial-gradient(circle at 50% 60%,#2b3f84,#121c44);box-shadow:inset 0 6px 12px rgba(0,0,0,.55)}.inside::before{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 2px rgba(0,0,0,.3),inset 8px 0 14px rgba(0,0,0,.35);border-radius:12px;pointer-events:none;z-index:1}
 .inside svg{width:100%;height:100%;display:block}
-.leaf{position:absolute;top:0;right:0;bottom:0;left:0;border-radius:12px;background:radial-gradient(120% 90% at 30% 20%,#d2594d,var(--wood) 45%,var(--wood2));transform-origin:left center;transition:transform .7s cubic-bezier(.3,.7,.3,1);display:grid;place-items:center;box-shadow:inset 0 2px 0 rgba(255,255,255,.35),inset 0 -5px 0 rgba(0,0,0,.25),inset 0 0 0 1px rgba(0,0,0,.2);backface-visibility:hidden;z-index:2}.leaf::before{content:"";position:absolute;top:16%;bottom:16%;left:14%;right:14%;border-radius:9px;box-shadow:inset 2px 2px 3px rgba(0,0,0,.28),inset -2px -2px 3px rgba(255,255,255,.22);pointer-events:none}.door.open .leaf{box-shadow:-10px 0 18px rgba(0,0,0,.35)}
+.leaf{position:absolute;inset:0;border-radius:12px;background:radial-gradient(120% 90% at 30% 20%,#d2594d,var(--wood) 45%,var(--wood2));transform-origin:left center;transition:transform .7s cubic-bezier(.3,.7,.3,1);display:grid;place-items:center;box-shadow:inset 0 2px 0 rgba(255,255,255,.35),inset 0 -5px 0 rgba(0,0,0,.25),inset 0 0 0 1px rgba(0,0,0,.2);backface-visibility:hidden;z-index:2}.leaf::before{content:"";position:absolute;inset:16% 14%;border-radius:9px;box-shadow:inset 2px 2px 3px rgba(0,0,0,.28),inset -2px -2px 3px rgba(255,255,255,.22);pointer-events:none}.door.open .leaf{box-shadow:-10px 0 18px rgba(0,0,0,.35)}
 .leaf b{position:relative;font:700 clamp(22px,4.6vw,36px)/1 Fredoka,sans-serif;color:#fff6e3;text-shadow:0 -1px 0 rgba(255,255,255,.5),0 2px 0 #7d2621,0 4px 6px rgba(0,0,0,.35)}
 .leaf i{position:absolute;right:8%;top:50%;width:9px;height:9px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff6c8,#ffcf4a 45%,#a87412);box-shadow:0 2px 2px rgba(0,0,0,.35)}
 .leaf .snowcap{position:absolute;left:-3px;right:-3px;top:-5px;height:11px;border-radius:9px 9px 7px 7px;background:linear-gradient(#fff,#dfe8fb);box-shadow:0 2px 2px rgba(0,0,0,.15)}.leaf .snowcap::after{content:"";position:absolute;left:18%;top:8px;width:9px;height:9px;border-radius:0 0 50% 50%;background:#eef3fd;box-shadow:22px -2px 0 -2px #eef3fd,40px 1px 0 -1px #eef3fd}
@@ -35,7 +36,7 @@ h1 span{color:var(--glow);text-shadow:0 0 18px rgba(141,255,110,.55)}
 .door.open .leaf{transform:rotateY(-108deg)}
 .door.locked:active .leaf{animation:wobble .35s}
 @keyframes wobble{25%{transform:rotate(-3deg)}75%{transform:rotate(3deg)}}
-.door.open .inside::after{content:"";position:absolute;top:0;right:0;bottom:0;left:0;box-shadow:inset 0 0 18px rgba(141,255,110,.35)}
+.door.open .inside::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 18px rgba(141,255,110,.35)}
 .bar{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;margin-top:20px}
 .count{font:600 17px Fredoka,sans-serif}
 .dots{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
@@ -47,7 +48,7 @@ h1 span{color:var(--glow);text-shadow:0 0 18px rgba(141,255,110,.55)}
 .note{color:var(--soft);font-size:14px;margin-top:14px}
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,40px);opacity:0;background:#fff3dc;color:#2a1d10;padding:12px 18px;border-radius:14px;max-width:min(92vw,420px);font-weight:600;transition:.3s;z-index:20;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.4)}
 .toast.show{transform:translate(-50%,0);opacity:1}
-.ov{position:fixed;top:0;right:0;bottom:0;left:0;background:rgba(5,10,30,.78);display:none;z-index:30;padding:16px;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}.ov.show{display:flex}
+.ov{position:fixed;inset:0;background:rgba(5,10,30,.78);display:none;z-index:30;padding:16px;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}.ov.show{display:flex}
 
 .card{margin:auto;background:#fff8ec;color:#24190f;border-radius:20px;max-width:520px;width:100%;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6);animation:pop .35s cubic-bezier(.3,1.4,.5,1)}
 @keyframes pop{from{transform:scale(.85);opacity:0}}
@@ -57,49 +58,12 @@ h1 span{color:var(--glow);text-shadow:0 0 18px rgba(141,255,110,.55)}
 .card h2{font:700 26px/1.1 Fredoka,sans-serif;margin:0 0 8px;text-wrap:balance}
 .card h2 em{font-style:normal;color:var(--wood)}
 .card p{margin:0 0 10px;font-size:16.5px}
-.who{display:flex;gap:12px;align-items:flex-start;background:#f1e4cc;border-radius:12px;padding:10px 14px;margin-bottom:8px}.who p{margin:0}.tag{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:700 16px Fredoka,sans-serif;color:#fff}.tl{background:#e2453c}.story{display:none;margin:6px 0 4px;padding:14px 16px;border-radius:12px;background:#fffdf6;border:2px dashed #c98a45}.story .hint{font-weight:700;color:#a8382f;font-size:15px}.story h3{font:700 21px/1.15 Fredoka,sans-serif;margin:4px 0 8px}.story .read{width:100%;margin-top:4px;background:#a8382f;border-color:#a8382f;color:#fff;font-size:16px}.rd{position:fixed;top:0;right:0;bottom:0;left:0;z-index:40;background:#fffaf0;color:#24190f;display:none;flex-direction:column}.rd.show{display:flex}.rd header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:max(14px,0px) 18px 10px;border-bottom:2px dashed #c98a45}.rd h3{font:700 20px/1.15 Fredoka,sans-serif;margin:0}.rd .pg{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:24px 22px;display:flex;align-items:center;justify-content:center}.rd .pg p{max-width:34em;font-size:20px;line-height:1.6;margin:0;-webkit-user-select:text;user-select:text}.rd footer{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 18px max(14px,0px);border-top:2px dashed #c98a45}.rd .btn{border-color:#24190f;color:#24190f}.rd .btn:disabled{opacity:.35}.rd .no{font:600 15px Nunito,sans-serif}.credbtn{display:none;width:100%;margin:6px 0 4px;background:linear-gradient(135deg,#ffcf4a,#e0a623);border-color:#a8740f;color:#3a2600;font-size:17px}.card.party .pic .bob{animation:dance .7s ease-in-out infinite alternate}@keyframes dance{from{transform:translateY(0) rotate(-6deg)}to{transform:translateY(-6px) rotate(6deg)}}body.party #bulbs circle{animation:blink .5s steps(2) infinite}body.party #bulbs circle:nth-child(4n+1),body.party #bulbs circle:nth-child(4n+2){animation-delay:-.25s}@keyframes blink{50%{opacity:.15}}.cred{position:fixed;top:0;right:0;bottom:0;left:0;z-index:50;background:#050a1f;color:#f4f1ea;display:none;overflow:hidden;text-align:center}.cred.show{display:block}.cred .roll{position:absolute;left:0;right:0;top:100%;padding:0 24px;animation:roll 34s linear forwards}.cred h3{font:700 30px Fredoka,sans-serif;color:var(--glow);margin:40px 0 6px}.cred h4{font:600 14px Nunito,sans-serif;color:#b9c3e6;margin:26px 0 2px;letter-spacing:.04em}.cred p{font:600 19px Fredoka,sans-serif;margin:2px 0}.cred svg{width:120px;height:104px}.cred #credx{position:absolute;right:16px;top:max(16px,0px);border-color:#b9c3e6;color:#f4f1ea;z-index:2}@keyframes roll{to{transform:translateY(calc(-100% - 100vh))}}.coupon{display:none;position:relative;margin:8px 0 6px;padding:14px 16px 16px;border-radius:12px;background:repeating-linear-gradient(45deg,#fff7e0 0 10px,#fff1cc 10px 20px);border:2.5px dashed #c98a45}.coupon .ch{font:700 13px Fredoka,sans-serif;color:#a8382f;letter-spacing:.02em}.coupon p{margin:4px 0 10px;font:600 18px/1.3 Fredoka,sans-serif}.coupon .redeem{background:#2f8f4a;border-color:#2f8f4a;color:#fff}.coupon .stamp{display:none;position:absolute;right:10px;bottom:10px;transform:rotate(-12deg);border:3px solid #c22f28;color:#c22f28;border-radius:8px;padding:4px 10px;font:700 15px Fredoka,sans-serif;background:rgba(255,255,255,.6)}.coupon.used .stamp{display:block;animation:stampin .4s cubic-bezier(.2,1.6,.4,1)}.coupon.used .redeem{display:none}.coupon.used p{opacity:.6}@keyframes stampin{from{transform:rotate(-12deg) scale(2.2);opacity:0}}.find{display:none;gap:2px;margin-top:6px;padding:12px 14px;border-radius:12px;background:#e2453c;color:#fff;text-decoration:none;box-shadow:0 0 0 3px #ffcf4a inset}.find b{font:700 13px Fredoka,sans-serif;color:#ffcf4a}.find span{font:600 17px Fredoka,sans-serif;text-decoration:underline}.find small{font-size:14px;opacity:.92}.find:focus-visible{outline:3px solid #1d4fa8;outline-offset:2px}.tm{background:#1d4fa8}
+.who{display:flex;gap:12px;align-items:flex-start;background:#f1e4cc;border-radius:12px;padding:10px 14px;margin-bottom:8px}.who p{margin:0}.tag{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:700 16px Fredoka,sans-serif;color:#fff}.tl{background:#e2453c}.story{display:none;margin:6px 0 4px;padding:14px 16px;border-radius:12px;background:#fffdf6;border:2px dashed #c98a45}.story .hint{font-weight:700;color:#a8382f;font-size:15px}.story h3{font:700 21px/1.15 Fredoka,sans-serif;margin:4px 0 8px}.story .read{width:100%;margin-top:4px;background:#a8382f;border-color:#a8382f;color:#fff;font-size:16px}.rd{position:fixed;inset:0;z-index:40;background:#fffaf0;color:#24190f;display:none;flex-direction:column}.rd.show{display:flex}.rd header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:max(14px,env(safe-area-inset-top)) 18px 10px;border-bottom:2px dashed #c98a45}.rd h3{font:700 20px/1.15 Fredoka,sans-serif;margin:0}.rd .pg{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:24px 22px;display:flex;align-items:center;justify-content:center}.rd .pg p{max-width:34em;font-size:20px;line-height:1.6;margin:0;-webkit-user-select:text;user-select:text}.rd footer{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 18px max(14px,env(safe-area-inset-bottom));border-top:2px dashed #c98a45}.rd .btn{border-color:#24190f;color:#24190f}.rd .btn:disabled{opacity:.35}.rd .no{font:600 15px Nunito,sans-serif}.credbtn{display:none;width:100%;margin:6px 0 4px;background:linear-gradient(135deg,#ffcf4a,#e0a623);border-color:#a8740f;color:#3a2600;font-size:17px}.card.party .pic .bob{animation:dance .7s ease-in-out infinite alternate}@keyframes dance{from{transform:translateY(0) rotate(-6deg)}to{transform:translateY(-6px) rotate(6deg)}}body.party #bulbs circle{animation:blink .5s steps(2) infinite}body.party #bulbs circle:nth-child(4n+1),body.party #bulbs circle:nth-child(4n+2){animation-delay:-.25s}@keyframes blink{50%{opacity:.15}}.cred{position:fixed;inset:0;z-index:50;background:#050a1f;color:#f4f1ea;display:none;overflow:hidden;text-align:center}.cred.show{display:block}.cred .roll{position:absolute;left:0;right:0;top:100%;padding:0 24px;animation:roll 34s linear forwards}.cred h3{font:700 30px Fredoka,sans-serif;color:var(--glow);margin:40px 0 6px}.cred h4{font:600 14px Nunito,sans-serif;color:#b9c3e6;margin:26px 0 2px;letter-spacing:.04em}.cred p{font:600 19px Fredoka,sans-serif;margin:2px 0}.cred svg{width:120px;height:104px}.cred #credx{position:absolute;right:16px;top:max(16px,env(safe-area-inset-top));border-color:#b9c3e6;color:#f4f1ea;z-index:2}@keyframes roll{to{transform:translateY(calc(-100% - 100vh))}}.coupon{display:none;position:relative;margin:8px 0 6px;padding:14px 16px 16px;border-radius:12px;background:repeating-linear-gradient(45deg,#fff7e0 0 10px,#fff1cc 10px 20px);border:2.5px dashed #c98a45}.coupon .ch{font:700 13px Fredoka,sans-serif;color:#a8382f;letter-spacing:.02em}.coupon p{margin:4px 0 10px;font:600 18px/1.3 Fredoka,sans-serif}.coupon .redeem{background:#2f8f4a;border-color:#2f8f4a;color:#fff}.coupon .stamp{display:none;position:absolute;right:10px;bottom:10px;transform:rotate(-12deg);border:3px solid #c22f28;color:#c22f28;border-radius:8px;padding:4px 10px;font:700 15px Fredoka,sans-serif;background:rgba(255,255,255,.6)}.coupon.used .stamp{display:block;animation:stampin .4s cubic-bezier(.2,1.6,.4,1)}.coupon.used .redeem{display:none}.coupon.used p{opacity:.6}@keyframes stampin{from{transform:rotate(-12deg) scale(2.2);opacity:0}}.find{display:none;gap:2px;margin-top:6px;padding:12px 14px;border-radius:12px;background:#e2453c;color:#fff;text-decoration:none;box-shadow:0 0 0 3px #ffcf4a inset}.find b{font:700 13px Fredoka,sans-serif;color:#ffcf4a}.find span{font:600 17px Fredoka,sans-serif;text-decoration:underline}.find small{font-size:14px;opacity:.92}.find:focus-visible{outline:3px solid #1d4fa8;outline-offset:2px}.tm{background:#1d4fa8}
 .card .row{display:flex;gap:10px;justify-content:space-between;margin-top:14px}
 .card .btn{border-color:#24190f;color:#24190f}
 .flake{position:fixed;top:-10px;width:6px;height:6px;border-radius:50%;background:#fff;opacity:.7;z-index:0;animation:fall linear infinite;pointer-events:none}
 @keyframes fall{to{transform:translate(30px,105vh)}}
 @media(prefers-reduced-motion:reduce){.card.party .pic .bob,body.party #bulbs circle{animation:none}.cred .roll{animation:none;top:60px;position:relative}.cred{overflow:auto}.smoke,.twk,.burst{display:none}.card .pic .bob{animation:none}.flake{display:none}.leaf{transition:none}.card{animation:none}}
-
-/* Switch / alte Browser */
-.leaf{-webkit-backface-visibility:hidden}
-.leaf,.tag,.find{align-items:center;justify-items:center;justify-content:center}
-.bar>*{margin:0 20px 12px 0}
-.dots s{margin-right:4px}
-.who .tag{margin-right:12px}
-.card .row>*+*{margin-left:10px}
-.rd header>*+*,.rd footer>*+*{margin-left:10px}
-.grid{grid-gap:12px}
-@supports not (aspect-ratio:1){
-  .door{height:0;padding-top:133%}
-  .card .pic{position:relative;height:0;padding-top:70%}
-  .card .pic svg{position:absolute;top:0;left:0}
-  .door.big .leaf::after{width:62%;height:0;padding-top:62%}
-}
-@supports not (width:clamp(1px,2px,3px)){
-  .band{padding:28px 16px}
-  h1{font-size:44px}
-  .leaf b{font-size:30px}
-  .front{padding:16px}
-  .toast{max-width:420px}
-  .grid{grid-gap:12px}
-}
-@media (min-aspect-ratio:4/3) and (min-width:800px){
-  html,body{height:100%;overflow:hidden}
-  body{font-size:17px}
-  .band{max-width:none;height:100vh;padding:10px 18px;display:grid;grid-template-columns:600px minmax(0,1fr);grid-template-rows:auto auto auto 1fr;grid-column-gap:28px;align-content:start}
-  .band>h1{grid-column:2;grid-row:1;margin-top:60px}
-  .band>.sub{grid-column:2;grid-row:2}
-  .band>.bar{grid-column:2;grid-row:3;display:block}
-  .band>.bar>*{margin:0 0 14px 0}
-  .band>.note{grid-column:2;grid-row:4}
-  .house{grid-column:1;grid-row:1 / 5;width:600px;margin:0}
-  .grid{grid-template-columns:repeat(6,minmax(0,1fr))}
-  .moon{right:24px;top:14px}
-}
 </style>
 </head>
 <body>
@@ -129,387 +93,118 @@ h1 span{color:var(--glow);text-shadow:0 0 18px rgba(141,255,110,.55)}
 <div class="rd" id="rd" role="dialog" aria-modal="true" aria-labelledby="rdt"><header><h3 id="rdt"></h3><button class="btn" id="rdc">Zu</button></header><div class="pg" id="rdp"></div><footer><button class="btn" id="rdl">‹ Zurück</button><span class="no" id="rdn"></span><button class="btn" id="rdr">Weiter ›</button></footer></div><div class="cred" id="cred" role="dialog" aria-modal="true" aria-label="Abspann"><div class="roll" id="roll"></div><button class="btn" id="credx">Zu</button></div><div class="toast" id="toast"></div>
 <script>
 {
-  let render2 = function() {
-    for (const b of grid.children) {
-      const n = +b.dataset.n;
-      b.classList.toggle("open", opened.has(n));
-      b.classList.toggle("locked", !may(n));
-    }
-    const c = opened.size;
-    $("count").textContent = c === 24 ? "Alle 24 Türchen offen – Frohe Weihnachten!" : `${c} von 24 Türchen offen`;
-    $("dots").innerHTML = Array.from({ length: 24 }, (_, i) => `<s class="${i < c ? "on" : ""}"></s>`).join("");
-    const ch = $("cheat");
-    ch.textContent = "Schummel-Modus: " + (cheat ? "an" : "aus");
-    ch.classList.toggle("on", cheat);
-    ch.setAttribute("aria-pressed", cheat);
-    $("note").textContent = today.m === 12 ? `Heute ist der ${today.d}. Dezember. Ab dem 1. Dezember geht jeden Tag ein Türchen auf.`.replace("Ab dem 1. Dezember geht", "Jeden Tag geht") : "Ab dem 1. Dezember geht jeden Tag ein Türchen auf. Bis dahin hilft nur der Schummel-Modus.";
-    const bulbs = $("bulbs");
-    if (!bulbs.childElementCount) {
-      const w = document.getElementById("wire"), L = w.getTotalLength();
-      bulbs.innerHTML = Array.from({ length: 13 }, (_, i) => {
-        const p = w.getPointAtLength(L * (i + 0.5) / 13), c2 = ["#8dff6e", "#ff6b5e", "#ffcf4a"][i % 3];
-        return `<circle cx="${p.x}" cy="${p.y + 7}" r="11" fill="${c2}" opacity=".25"/><circle cx="${p.x}" cy="${p.y + 7}" r="5.5" fill="${c2}"/>`;
-      }).join("");
-    }
-  }, show2 = function(n) {
-    cur = n;
-    const d = DAYS[n - 1];
-    $("cp").innerHTML = svg(d.s);
-    $("ct").innerHTML = `<em>${n}.</em> ${d.t}`;
-    $("cl").textContent = d.l;
-    $("cm").textContent = d.m;
-    const g = $("cg");
-    if (d.g) {
-      $("cgh").textContent = d.g.h;
-      $("cgt").textContent = d.g.t;
-      $("cgb").textContent = "Geschichte lesen (" + d.g.x.length + " kurze Seiten)";
-      g.style.display = "block";
-    } else g.style.display = "none";
-    const cvv = $("cv");
-    if (d.v) {
-      $("cvf").textContent = d.v.f;
-      $("cvt").textContent = d.v.t;
-      cvv.classList.toggle("used", !!used[n]);
-      $("cvs").textContent = used[n] ? "Eingelöst " + used[n] : "";
-      cvv.style.display = "block";
-    } else cvv.style.display = "none";
-    $("ov").querySelector(".card").classList.toggle("party", n === 24);
-    $("credbtn").style.display = n === 24 ? "block" : "none";
-    document.body.classList.toggle("party", n === 24);
-    const f = $("cf");
-    if (d.h) {
-      f.href = d.h.u;
-      $("cft").textContent = d.h.t;
-      $("cfd").textContent = d.h.d + " Preis und Verfügbarkeit stehen im Shop.";
-      f.style.display = "grid";
-    } else f.style.display = "none";
-    $("ov").classList.add("show");
-    $("prev").disabled = !opened.has(n - 1);
-    $("next").disabled = !opened.has(n + 1);
-    $("close").focus();
-  };
-  var render = render2, show = show2;
-  const D = '<defs><radialGradient id="gg"><stop offset="0" stop-color="#d9ff9e"/><stop offset=".6" stop-color="#8dff6e"/><stop offset="1" stop-color="#3fbf3a"/></radialGradient><radialGradient id="hg" cx=".38" cy=".3" r=".75"><stop offset="0" stop-color="#ff8f80"/><stop offset=".55" stop-color="#e2453c"/><stop offset="1" stop-color="#a82822"/></radialGradient><radialGradient id="pg" cx=".38" cy=".3" r=".75"><stop offset="0" stop-color="#ffe0e9"/><stop offset=".55" stop-color="#ffb3c7"/><stop offset="1" stop-color="#e57f9c"/></radialGradient><radialGradient id="sk" cx=".4" cy=".32" r=".75"><stop offset="0" stop-color="#ffeadb"/><stop offset=".6" stop-color="#f5d0b0"/><stop offset="1" stop-color="#e0a985"/></radialGradient><radialGradient id="dk" cx=".38" cy=".3" r=".8"><stop offset="0" stop-color="#ffe9a0"/><stop offset=".6" stop-color="#ffc23a"/><stop offset="1" stop-color="#e8921c"/></radialGradient><radialGradient id="tg" cx=".4" cy=".25" r=".8"><stop offset="0" stop-color="#9cc25c"/><stop offset=".6" stop-color="#6b8e3a"/><stop offset="1" stop-color="#4a6524"/></radialGradient><radialGradient id="rg" cx=".4" cy=".3" r=".8"><stop offset="0" stop-color="#dfe5f0"/><stop offset="1" stop-color="#8a93a8"/></radialGradient><radialGradient id="shine" cx=".35" cy=".25" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><filter id="ds" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="2.2" stdDeviation="1.6" flood-color="#060c26" flood-opacity=".5"/></filter><radialGradient id="halo"><stop offset="0" stop-color="#8dff6e" stop-opacity=".55"/><stop offset="1" stop-color="#8dff6e" stop-opacity="0"/></radialGradient></defs>';
-  const T = (x, y, s, b) => `<g transform="translate(${x} ${y}) scale(${s})">${b}</g>`;
-  const eyes = (dx, y, c = "#0f1a3a") => `<circle cx="${-dx}" cy="${y}" r="2.6" fill="${c}"/><circle cx="${dx}" cy="${y}" r="2.6" fill="${c}"/><circle cx="${-dx + 0.9}" cy="${y - 0.9}" r=".9" fill="#fff"/><circle cx="${dx + 0.9}" cy="${y - 0.9}" r=".9" fill="#fff"/>`;
-  const hat = (c) => `<path d="M-13 -13 Q0 -24 13 -13 L4 -36 Z" fill="${c}"/><rect x="-15" y="-16" width="30" height="6" rx="3" fill="#fff"/><circle cx="5" cy="-37" r="4" fill="#fff"/>`;
-  const F = {
-    glow: (o = {}) => `<circle r="34" fill="url(#halo)"/><path d="M0 -18 Q3 -26 5 -31" stroke="#5fd34f" stroke-width="2.4" fill="none"/><circle cx="5.5" cy="-32" r="3.8" fill="#f1ff9a"/><ellipse rx="16" ry="18" fill="url(#gg)"/><ellipse cx="-5" cy="-8" rx="5" ry="3" fill="#fff" opacity=".45"/>${eyes(6, -2)}<path d="M-5 5 Q0 ${o.sad ? 2 : 10} 5 5" stroke="#0f1a3a" stroke-width="1.8" fill="none" stroke-linecap="round"/><circle cx="-10" cy="4" r="2.4" fill="#ff9aa8" opacity=".6"/><circle cx="10" cy="4" r="2.4" fill="#ff9aa8" opacity=".6"/>${o.hat ? hat("#e2453c") : ""}`,
-    hummi: (o = {}) => `<path d="M-4 -16 Q-10 -30 -22 -34 M4 -16 Q10 -30 22 -34" stroke="#c22f28" stroke-width="1.6" fill="none"/><line x1="-5" y1="-15" x2="-7" y2="-24" stroke="#c22f28" stroke-width="2.4"/><line x1="5" y1="-15" x2="7" y2="-24" stroke="#c22f28" stroke-width="2.4"/><circle cx="-7" cy="-26" r="4" fill="#fff"/><circle cx="7" cy="-26" r="4" fill="#fff"/><circle cx="-6.5" cy="-26" r="2" fill="#111"/><circle cx="7.5" cy="-26" r="2" fill="#111"/><path d="M-14 -4 Q-24 -8 -26 -18 Q-34 -14 -30 -4 Q-26 2 -14 2Z" fill="url(#hg)"/><path d="M14 -4 Q24 -8 26 -18 Q34 -14 30 -4 Q26 2 14 2Z" fill="url(#hg)"/><circle cx="8" cy="-24" r="1" fill="#fff"/><circle cx="-6" cy="-24" r="1" fill="#fff"/><ellipse rx="13" ry="17" fill="url(#hg)"/><ellipse cx="-4" cy="-8" rx="5" ry="6" fill="url(#shine)"/><path d="M-9 4 H9 M-8 9 H8" stroke="#b32a24" stroke-width="1.6"/><path d="M-8 16 L0 26 L8 16Z" fill="#c9362f"/><path d="M-4 -6 Q0 -2 4 -6" stroke="#5a0f0c" stroke-width="1.6" fill="none"/>${o.shirt ? '<path d="M-13 -2 H13 V10 H-13Z" fill="#1d4fa8"/><path d="M-13 3 H13" stroke="#fff" stroke-width="3"/>' : ""}${o.hat ? hat("#2f8f3a") : ""}`,
-    timmy: () => `<ellipse cx="22" cy="2" rx="9" ry="8" fill="#9cc46a"/><path d="M17 -2 L26 -5" stroke="#3a4a1c" stroke-width="2"/><circle cx="24" cy="1" r="1.8" fill="#222"/><path d="M20 7 Q24 5 28 7" stroke="#3a4a1c" stroke-width="1.4" fill="none"/><ellipse cx="-12" cy="10" rx="5" ry="4" fill="#9cc46a"/><ellipse cx="10" cy="10" rx="5" ry="4" fill="#9cc46a"/><path d="M-22 8 Q-20 -20 0 -20 Q20 -20 20 8Z" fill="url(#tg)"/><ellipse cx="-6" cy="-12" rx="7" ry="4" fill="url(#shine)"/><path d="M-10 -17 L-4 -6 L6 -6 L11 -16 M-4 -6 L-8 7 M6 -6 L10 7 M-18 -4 L-8 -2 M18 -4 L10 -2" stroke="#4d6a26" stroke-width="2" fill="none"/>`,
-    pig: (o = {}) => `<path d="M-14 -12 L-18 -24 L-6 -17Z M14 -12 L18 -24 L6 -17Z" fill="#f08aa7"/><circle r="18" fill="url(#pg)"/><ellipse cx="-6" cy="-9" rx="6" ry="4" fill="url(#shine)"/>${eyes(7, -5, "#3b1220")}<ellipse cy="5" rx="8" ry="6" fill="#f08aa7"/><circle cx="-3" cy="5" r="1.6" fill="#8a2c46"/><circle cx="3" cy="5" r="1.6" fill="#8a2c46"/>${o.antler ? '<path d="M-10 -16 Q-16 -30 -24 -32 M-16 -26 L-22 -22 M10 -16 Q16 -30 24 -32 M16 -26 L22 -22" stroke="#8a5a2b" stroke-width="2.6" fill="none" stroke-linecap="round"/>' : ""}`,
-    duck: () => `<rect x="-16" y="-6" width="30" height="26" rx="10" fill="url(#dk)"/><path d="M-10 4 H8 M-10 10 H8" stroke="#e08a12" stroke-width="2"/><circle cx="4" cy="-14" r="11" fill="url(#dk)"/><path d="M13 -14 L24 -11 L13 -8Z" fill="#ff7a1a"/><circle cx="6" cy="-17" r="2" fill="#222"/><rect x="-2" y="-30" width="10" height="6" rx="2" fill="#2f6fd1"/>`,
-    robo: () => `<ellipse cy="6" rx="26" ry="9" fill="#2b2f3a"/><ellipse rx="26" ry="9" fill="url(#rg)"/><ellipse cy="-1" rx="18" ry="5.5" fill="#b9c1d1"/><circle cx="10" cy="0" r="2" fill="#5fff7a"/>${eyes(5, -1, "#222")}`,
-    L: (o = {}) => `<path d="M-16 40 Q-16 14 0 14 Q16 14 16 40Z" fill="${o.shirt || "#e2453c"}"/><circle cy="0" r="14" fill="url(#sk)"/><circle cx="-8" cy="5" r="2.6" fill="#ff9aa8" opacity=".55"/><circle cx="8" cy="5" r="2.6" fill="#ff9aa8" opacity=".55"/><path d="M-14 -2 Q-14 -16 0 -16 Q14 -16 14 -2 Q8 -10 0 -10 Q-8 -10 -14 -2Z" fill="#f2cf6e"/><circle cy="-20" r="7" fill="#f2cf6e"/>${eyes(5, 1, "#2a1d10")}<path d="M-5 6 Q0 10 5 6" stroke="#8a3d2a" stroke-width="1.6" fill="none"/>${o.hat ? '<g transform="translate(0 -6)">' + hat("#e2453c") + "</g>" : ""}`,
-    M: (o = {}) => `<path d="M-17 40 Q-17 14 0 14 Q17 14 17 40Z" fill="#1d4fa8"/><path d="M-17 28 H17" stroke="#fff" stroke-width="4"/><circle r="14" fill="url(#sk)"/><circle cx="-8" cy="5" r="2.4" fill="#ff9aa8" opacity=".45"/><circle cx="8" cy="5" r="2.4" fill="#ff9aa8" opacity=".45"/><path d="M-14 -3 Q-13 -16 0 -16 Q13 -16 14 -3 Q10 -9 0 -9 Q-10 -9 -14 -3Z" fill="#e8c260"/>${eyes(5, 1, "#2a1d10")}<path d="${o.grump ? "M-5 8 Q0 5 5 8" : "M-5 6 Q0 10 5 6"}" stroke="#7a3a26" stroke-width="1.6" fill="none"/>${o.moose ? '<path d="M-10 -12 Q-22 -20 -24 -30 M-18 -18 L-26 -20 M10 -12 Q22 -20 24 -30 M18 -18 L26 -20" stroke="#8a5a2b" stroke-width="3" fill="none" stroke-linecap="round"/>' : ""}${o.pad ? '<g transform="translate(0 26)"><path d="M-14 -5 H14 Q20 -5 20 2 Q20 8 14 6 L9 3 H-9 L-14 6 Q-20 8 -20 2 Q-20 -5 -14 -5Z" fill="#20232c"/><circle cx="-10" cy="0" r="2" fill="#555c6e"/><circle cx="9" cy="-1" r="1.4" fill="#5fd3ff"/><circle cx="12" cy="1.5" r="1.4" fill="#ff6b5e"/></g>' : ""}`,
-    kurumi: () => `<g transform="translate(-56 -62)"><path d="M70 96C102 94 108 52 90 34C80 24 64 28 68 42C72 53 88 50 86 63C84 74 72 78 66 88Z" fill="#c56a3a"/><path d="M74 90c20-4 26-30 14-46" stroke="#e8a46a" stroke-width="4" fill="none" stroke-linecap="round"/><ellipse cx="49" cy="99" rx="8" ry="4" fill="#a65530"/><ellipse cx="63" cy="99" rx="7" ry="3.6" fill="#a65530"/><ellipse cx="54" cy="78" rx="18" ry="21" fill="#d27b45"/><ellipse cx="54" cy="83" rx="11" ry="14" fill="#f3d9b8"/><path d="M38 38L39 20L48 32Z" fill="#c56a3a"/><path d="M70 37L70 19L61 31Z" fill="#c56a3a"/><circle cx="54" cy="46" r="17" fill="#d27b45"/><ellipse cx="54" cy="54" rx="10" ry="7.5" fill="#f3d9b8"/><path d="M44 47q3.5-4 7 0M57 47q3.5-4 7 0" stroke="#3a2a26" stroke-width="2.6" fill="none" stroke-linecap="round"/><circle cx="41" cy="54" r="3.4" fill="#c97a7e" fill-opacity=".55"/><circle cx="67" cy="54" r="3.4" fill="#c97a7e" fill-opacity=".55"/><ellipse cx="54" cy="52" rx="2.6" ry="2" fill="#3a2a26"/><path d="M49 56q5 5 10 0" stroke="#3a2a26" stroke-width="1.8" fill="#c97a7e" stroke-linecap="round"/><rect x="52" y="56" width="4" height="3.4" rx=".8" fill="#fff"/><ellipse cx="54" cy="70" rx="5.5" ry="6.2" fill="#e0a43a"/><path d="M48.5 66q5.5-5 11 0v-1.6q-5.5-4.6-11 0z" fill="#9a6a4e"/><ellipse cx="46" cy="70" rx="4.5" ry="3.5" fill="#c56a3a"/><ellipse cx="62" cy="70" rx="4.5" ry="3.5" fill="#c56a3a"/><path d="M38 61q16 8 32 0l1 6q-17 8-34 0z" fill="#2f6f6a"/><path d="M60 64l3 16 6-2-3-14z" fill="#2f6f6a"/><path d="M40 35q14-9 28 0q-4-14-14-17q-8 4-14 17z" fill="#c8483c"/><path d="M54 18q10-4 16 6" stroke="#c8483c" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="71" cy="26" r="3.6" fill="#fbf5ec"/><path d="M39 35.5q15-6 30 0" stroke="#fbf5ec" stroke-width="3.4" fill="none" stroke-linecap="round"/></g>`,
-    tree: () => `<rect x="-4" y="30" width="8" height="10" fill="#6b4423"/><path d="M0 -36 L22 0 H10 L28 30 H-28 L-10 0 H-22Z" fill="#2f8f4a"/><path d="M0 -44 l3 6 7 1 -5 5 1 7 -6 -3 -6 3 1 -7 -5 -5 7 -1Z" fill="#ffcf4a"/>`,
-    gift: (o = {}) => `<rect x="-16" y="-10" width="32" height="26" rx="3" fill="${o.c || "#2f6fd1"}"/><rect x="-18" y="-16" width="36" height="8" rx="2" fill="${o.c || "#2f6fd1"}"/><rect x="-3" y="-16" width="6" height="32" fill="#ffcf4a"/><path d="M0 -16 Q-12 -28 -12 -18 Q-10 -14 0 -16 Q12 -28 12 -18 Q10 -14 0 -16" fill="#ffcf4a"/>`,
-    star: () => `<path d="M0 -14 l4 9 10 1 -8 7 2 10 -8 -5 -8 5 2 -10 -8 -7 10 -1Z" fill="#ffcf4a"/>`,
-    cookie: () => `<path d="M0 -14 l4 9 10 1 -8 7 2 10 -8 -5 -8 5 2 -10 -8 -7 10 -1Z" fill="#c98a45" stroke="#8a5a2b" stroke-width="1.5"/><circle cx="-2" cy="0" r="1.4" fill="#fff"/><circle cx="3" cy="3" r="1.4" fill="#e2453c"/>`,
-    aperol: () => `<path d="M-9 -16 H9 L6 10 H-6Z" fill="#ffffff" opacity=".35"/><path d="M-8 -8 H8 L6 10 H-6Z" fill="#ff7a1a"/><rect x="-1" y="10" width="2" height="8" fill="#ddd"/><rect x="-7" y="18" width="14" height="2" rx="1" fill="#ddd"/><circle cx="7" cy="-12" r="5" fill="#ffa53a" stroke="#fff" stroke-width="1"/>`,
-    beer: () => `<rect x="-9" y="-12" width="18" height="26" rx="3" fill="#f4b528"/><path d="M9 -6 Q17 -6 17 2 Q17 8 9 8" stroke="#ddd" stroke-width="3" fill="none"/><path d="M-10 -12 Q-6 -20 0 -15 Q5 -21 10 -12Z" fill="#fff"/>`,
-    candle: () => `<rect x="-4" y="-10" width="8" height="22" rx="2" fill="#fff3dc"/><path d="M0 -20 Q4 -14 0 -11 Q-4 -14 0 -20Z" fill="#ffcf4a"/>`,
-    ball: () => `<circle r="7" fill="#fff"/><circle cx="-2" cy="-2" r="1" fill="#ccd"/><circle cx="2" cy="1" r="1" fill="#ccd"/><circle cx="-1" cy="3" r="1" fill="#ccd"/>`,
-    snowman: () => `<circle cy="14" r="16" fill="#f7fbff"/><circle cy="-10" r="11" fill="#f7fbff"/><path d="M0 -10 L10 -8 L0 -7Z" fill="#ff7a1a"/><circle cx="-4" cy="-13" r="1.5" fill="#222"/><circle cx="3" cy="-13" r="1.5" fill="#222"/><rect x="-9" y="-28" width="18" height="10" fill="#222"/><rect x="-12" y="-20" width="24" height="3" fill="#222"/>`,
-    fiat: () => `<path d="M-36 6 Q-34 -10 -18 -12 Q-10 -26 10 -24 Q24 -22 30 -10 Q38 -8 38 6Z" fill="#fff"/><path d="M-14 -12 Q-6 -21 8 -20 Q18 -19 22 -11Z" fill="#9fc3e6"/><circle cx="-20" cy="7" r="8" fill="#222"/><circle cx="22" cy="7" r="8" fill="#222"/><circle cx="-20" cy="7" r="3" fill="#bbb"/><circle cx="22" cy="7" r="3" fill="#bbb"/><circle cx="34" cy="-4" r="3" fill="#ffcf4a"/>`,
-    towel: () => `<rect x="-24" y="-12" width="48" height="26" rx="3" fill="#2a5fc4"/><path d="M-24 -4 H24 M-24 6 H24" stroke="#fff" stroke-width="3"/>`,
-    house: () => `<rect x="-20" y="-6" width="40" height="30" fill="#c98a45"/><path d="M-26 -4 L0 -28 L26 -4Z" fill="#8a5a2b"/><path d="M-26 -4 L0 -28 L26 -4" stroke="#fff" stroke-width="3" fill="none" stroke-dasharray="3 3"/><rect x="-5" y="8" width="10" height="16" fill="#6b4423"/><circle cx="-12" cy="4" r="3" fill="#e2453c"/><circle cx="12" cy="4" r="3" fill="#2f8f4a"/>`,
-    castle: () => `<rect x="-24" y="-10" width="48" height="30" fill="#c98a45"/><path d="M-24 -10 v-8 h8 v8 h8 v-8 h8 v8 h8 v-8 h8 v8 h8 v-8 h-0" fill="#c98a45" stroke="#8a5a2b" stroke-width="2"/><rect x="-6" y="4" width="12" height="16" rx="6" fill="#6b4423"/><path d="M-20 0 H20" stroke="#fff" stroke-width="2" stroke-dasharray="3 3"/>`,
-    sock: () => `<path d="M-6 -18 H8 V6 Q8 16 -2 16 H-14 Q-20 16 -20 10 Q-20 4 -12 4 H-6Z" fill="#e2453c"/><rect x="-7" y="-20" width="16" height="6" fill="#fff"/><circle cx="1" cy="-4" r="3" fill="#ffcf4a"/>`,
-    tv: () => `<rect x="-28" y="-20" width="56" height="36" rx="4" fill="#222"/><rect x="-24" y="-16" width="48" height="28" fill="#3a2a5a"/><rect x="-6" y="16" width="12" height="6" fill="#222"/>`,
-    ribbon: () => `<path d="M-30 0 Q-15 -14 0 0 Q15 14 30 0" stroke="#ffcf4a" stroke-width="4" fill="none"/>`
-  };
-  let BI = 0;
-  const P = (n, x, y, s = 1, o) => T(x, y, s, `<g filter="url(#ds)"><g class="bob" style="animation-delay:-${BI++ * 0.7 % 3.2}s">${F[n](o)}</g></g>`);
-  const ground = '<defs><linearGradient id="sn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c9d8f5"/></linearGradient></defs><ellipse cx="100" cy="134" rx="124" ry="24" fill="#b9c9ee"/><ellipse cx="100" cy="129" rx="114" ry="15" fill="url(#sn)"/><circle cx="40" cy="126" r="1.2" fill="#fff"/><circle cx="150" cy="124" r="1" fill="#fff"/><circle cx="96" cy="131" r="1.1" fill="#fff"/>';
-  const sky = (n) => Array.from({ length: n }, (_, i) => `<circle cx="${i * 47 % 200}" cy="${i * 29 % 70 + 6}" r="${i % 3 ? 1 : 1.6}" fill="#fff" opacity=".8"/>`).join("");
-  const svg = (b) => `<svg viewBox="0 0 200 140" aria-hidden="true">${D}${sky(12)}${ground}${b}</svg>`;
-  const DAYS = [
-    { t: "Der erste Glowbie", l: "setzt einen Glowbie mit Weihnachtsmütze ins Küchenfenster. „Das ist Deko, keine Neuanschaffung.“", m: "„Grüner Plastikschrott mit Mütze bleibt grüner Plastikschrott.“ Er schaut trotzdem zweimal hin.", s: P("glow", 100, 92, 1.5, { hat: 1 }) + P("M", 165, 96, 0.9, { grump: 1 }) },
-    { t: "Adventskranz, Hummer-Edition", h: { t: "Hummer-Socken für kalte Adventsfüße", d: "Zwei Paar Damensocken mit Hummern und Krabben (Foozys) bei eBay. Der Händler sitzt in den USA, also beim Bestellen den Versand nach Deutschland prüfen.", u: "https://www.ebay.de/itm/254612412366" }, l: "setzt Hummi in die Mitte des Adventskranzes. Er bewacht die Kerzen und zählt mit den Scheren bis Weihnachten mit.", m: "zündet die erste Kerze an und fragt, ob Hummi brennbar ist. L schaut ihn sehr, sehr lange an.", s: P("candle", 55, 104) + P("candle", 80, 98) + P("candle", 120, 98) + P("candle", 145, 104) + '<ellipse cx="100" cy="114" rx="58" ry="10" fill="#2f8f4a"/>' + P("hummi", 100, 92, 1.1) },
-    { t: "Der Glowbie-Baum", h: { t: "Hummer für den Christbaum", d: "Bei H&M Home gibt es einen roten Hummer-Anhänger mit Pailletten und Perlen. Hier ist ein Artikel dazu.", u: "https://www.desired.de/lifestyle/vergiss-langweilige-kugeln-h-m-home-hat-die-schoenste-deko-fuer-deinen-weihnachtsbaum--01K9CEJPSTS5KVBRW8KRA10D3Q" }, l: "hängt Glowbies statt Kugeln in den Baum. Er leuchtet jetzt auch ohne Strom.", m: "„Ich gebe zu: Das spart Stromkosten.“ Das Netteste, was er je über Glowbies gesagt hat.", s: P("tree", 100, 88, 1.7) + P("glow", 88, 86, 0.32) + P("glow", 112, 100, 0.32) + P("glow", 96, 112, 0.32) + P("glow", 104, 70, 0.3) + P("glow", 122, 118, 0.3) + P("glow", 76, 116, 0.3) },
-    { t: "Plätzchen mit Doublebass", l: "backt Plätzchen mit Metal auf voller Lautstärke und knetet im Takt. Ausstechform: natürlich Hummer.", m: "bekommt die Sterne. Er isst sie im Call und hat seitdem Krümel im Headset.", s: P("L", 60, 92, 1) + P("cookie", 115, 108) + P("cookie", 145, 112) + P("cookie", 130, 92, 0.8) + P("hummi", 170, 104, 0.6) },
-    { t: "Donald glitzert", l: "findet, Donald, der Saugroboter, ist jetzt festlicher als die ganze Wohnung: Er hat das Lametta eingesaugt und zieht eine Glitzerspur hinter sich her.", m: "will Donald auf der Driving Range zum Bälle-Einsammeln einsetzen. Mit dem Lametta findet man ihn dort wenigstens wieder.", s: P("robo", 100, 110, 1.6) + P("star", 60, 70, 0.6) + P("star", 140, 60, 0.5) + P("star", 120, 82, 0.4) + P("star", 75, 92, 0.35) },
-    { t: "Nikolaus!", l: "findet im Stiefel einen Schokohummer. Sie war es nicht, sagt sie.", m: "findet im Golfschuh einen Glowbie. Er war es nicht, sagt er. Hummi schaut sehr unschuldig an die Decke.", s: P("glow", 70, 100, 1.1, { hat: 1 }) + P("gift", 130, 108, 1.2, { c: "#e2453c" }) + P("hummi", 170, 100, 0.7) },
-    { t: "Weihnachtsmarkt", v: { f: "von Kollege S für L", t: "Einmal Aperol, ausgegeben von Kollege S. Mit extra Orangenscheibe." }, l: "bestellt Aperol-Punsch, den es nicht gibt, und bekommt ihn trotzdem. Dazu eine Hummer-Kugel aus Glas, „für den Baum“.", m: "erklärt dem Standbetreiber seinen Golfschwung und bestellt dann ein Bier. Am Glühweinstand. Er bekommt es.", s: P("L", 60, 92) + P("aperol", 90, 104, 1) + P("beer", 118, 106, 1) + P("M", 150, 92) },
-    { t: "Adventsspiel auf der Alm", l: "hat Hummi Trikot und Weihnachtsmütze gleichzeitig angezogen. Bei jedem Arminia-Tor fliegt er einmal durchs Wohnzimmer.", m: "„Das ist kein Kuscheltier, das ist ein Glücksbringer.“ Er fängt ihn jedes Mal.", s: P("hummi", 100, 96, 1.5, { shirt: 1 }) + P("M", 160, 96, 0.85) + P("ball", 40, 100, 1) },
-    { t: "Wunschzettel", l: "wünscht sich „irgendwas mit Hummer“. Die Glowbies haben heimlich auch einen Zettel geschrieben. Darauf steht nur: „Mehr.“", m: "wünscht sich einen neuen Driver und „vier Stunden GTA, in denen mich keiner anspricht“.", s: '<rect x="70" y="34" width="60" height="80" rx="4" fill="#fff3dc" transform="rotate(-5 100 74)"/><path d="M80 52 H120 M80 64 H118 M80 76 H112" stroke="#a8382f" stroke-width="3" transform="rotate(-5 100 74)"/>' + P("glow", 150, 104, 0.9) + P("glow", 45, 106, 0.7) },
-    { t: "Paket-Alarm", v: { f: "von Kollege S für L", t: "Eine Shopping-Tour mit Kollege S. S trägt die Tüten und erzählt M kein Wort." }, l: "Elf Pakete diese Woche. „Das sind alles Geschenke. Für dich.“ Eins davon blinzelt.", m: "merkt nichts. Arminia spielt, das Bier steht bereit, und in der Halbzeit ist „keine Zeit für Pakete“.", s: P("gift", 70, 108, 1.3, { c: "#2f6fd1" }) + P("gift", 125, 110, 1.1, { c: "#e2453c" }) + P("glow", 98, 78, 0.8) + P("M", 160, 92, 0.8) + P("beer", 188, 112, 0.7) },
-    { t: "Schweinderl, das Rentier", l: "hat dem Schweinderl im Flur ein Geweih aus Pfeifenreinigern gebastelt. Es zieht ab sofort den Schlitten. Theoretisch.", m: "stolpert nachts über das Rentier-Schweinderl und entschuldigt sich bei ihm.", s: P("pig", 100, 96, 1.6, { antler: 1 }) },
-    { t: "Schaumbad mit Erpel", g: { h: "Wink mit dem Hummerschwanz: L soll mehr lesen. Hinter diesem Türchen fängt sie schon mal an, im Schaumbad, mit einer kleinen Hummergeschichte.", t: "Hinnerk und das Buch im Sand", x: ["Tief unten in der Nordsee wohnte Hinnerk, ein Hummer mit sehr langen Fühlern und sehr wenig Geduld. Die anderen Hummer sammelten Muscheln. Hinnerk sammelte Langeweile.", "Eines Nachts sank etwas Eckiges durchs Wasser und landete direkt vor seiner Höhle: ein Buch. Jemand hatte es von der Fähre fallen lassen, Seite 37 war mit einem Kassenbon markiert.", "Hinnerk hatte noch nie gelesen. Er versuchte es mit der linken Schere. Die Seite riss. Er versuchte es mit der rechten. Die nächste Seite riss auch. Dann nahm er die Fühler, ganz vorsichtig, und blätterte um.", "Es war eine Geschichte über einen Leuchtturm, der jeden Abend für jemanden leuchtete, den er nie gesehen hatte. Hinnerk las sie dreimal. Dann las er sie dem Seestern vor, dem Taschenkrebs und einer sehr skeptischen Scholle.", "Am vierten Abend saßen zwanzig Tiere vor seiner Höhle. Am zehnten waren es hundert. Die Scholle kam jeden Abend und tat so, als wäre sie nur zufällig da.", "Hinnerk sammelt seitdem keine Langeweile mehr, nur noch Bücher, die von Fähren fallen. Und die Seite mit dem Kassenbon liest er immer zuletzt. Das Beste hebt man sich auf."] }, l: "liegt im Rituals-Schaumbad. Der Wärmflaschen-Erpel thront auf dem Wannenrand und überwacht alles. Timmy grummelt aus dem Flur.", m: "will auch baden. Der Erpel lässt ihn nicht. M duscht.", s: '<rect x="40" y="96" width="120" height="30" rx="14" fill="#fff"/><circle cx="60" cy="96" r="9" fill="#fff"/><circle cx="80" cy="92" r="11" fill="#fff"/><circle cx="104" cy="94" r="9" fill="#fff"/><circle cx="128" cy="92" r="10" fill="#fff"/>' + P("duck", 150, 82, 1.2) },
-    { t: "Timmy und der Pulli", l: "hat Timmy einen Weihnachtspulli gestrickt, mit Loch für den Kopf. Timmy: „Grmpf.“ Er trägt ihn trotzdem.", m: "will auch einen Pulli. L strickt ihm einen. Mit Hummer drauf. Er trägt ihn trotzdem.", s: P("timmy", 100, 104, 1.8) + P("star", 150, 40, 0.8) },
-    { t: "Das Handtuch-Drama", l: "legt Ms Check24-Handtuch als Baumdecke unter den Christbaum. „Es passt farblich!“", m: "sagt den Rest des Tages nichts. Donald, der Saugroboter, hat sich vorsichtshalber unter dem Sofa geparkt.", s: P("towel", 100, 116, 1.6) + P("tree", 100, 74, 1) + P("M", 165, 96, 0.85, { grump: 1 }) },
-    { t: "Call mit Elchmütze", l: "hört aus dem Büro, wie M im Chef-Call „Ho ho ho“ sagt, und kritzelt einen Hummer mit Elchgeweih auf ihren Block.", m: "trägt im Weihnachts-Call eine Elchmütze und unterm Tisch den Controller: „Man kann GTA nicht pausieren, wenn man verfolgt wird.“ (Doch, kann man.)", s: P("tv", 100, 80, 2) + P("M", 100, 82, 0.9, { moose: 1, pad: 1 }) },
-    { t: "Tatort Lebkuchenhaus", l: "schaut eine True-Crime-Doku über ein Lebkuchenhaus, dem nachts ein Fenster fehlte. Hauptverdächtiger: M.", m: "hat Krümel am Pulli, aber ein Alibi: Er war die ganze Nacht auf der Driving Range. Im Dezember. Im Dunkeln.", s: P("house", 100, 98, 1.7) + P("L", 165, 96, 0.8) },
-    { t: "Golf im Schnee", l: "schaut mit Aperol vom Fenster aus zu, wie M im Schnee seinen Schwung übt.", m: "Der Ball ist weg. Für immer. Er ist weiß. Der Schnee ist auch weiß. Der Schneemann schweigt.", s: P("snowman", 150, 96, 1.2) + P("M", 60, 96) + P("ball", 105, 122, 0.8) },
-    { t: "Lichterkette gegen Glowbies", l: "Die Glowbies leuchten heller als Ms neue Lichterkette. Sie wissen das und lächeln sehr zufrieden.", m: "hat zum Aufhängen 40 Minuten und zwei Bier gebraucht. „Die Lichterkette hat sich von selbst verknotet.“", s: P("ribbon", 100, 58, 2) + P("glow", 50, 100, 0.9) + P("glow", 100, 96, 1.1) + P("glow", 150, 100, 0.9) },
-    { t: "Wichteln mit Kollege S", v: { f: "von Kollege S für L", t: "Ein Ausmist-Seminar mit Kollege S. Kurumi kommt als Assistentin mit, Hummer-Deko ist von der Prüfung ausgenommen." }, l: "Wichteln mit Kollege S: Er hat L gezogen und schenkt ihr einen riesigen Kuschelhummer. Hummi ist skeptisch, er ist nur halb so groß. Dafür darf S ihr danach beim Ausmisten in der Wohnung helfen, und Kurumi hilft beim Kruschteln mit.", m: "bekommt beim Firmenwichteln einen Kaffeebecher. Seinen eigenen. Er hatte ihn seit Oktober gesucht.", s: P("hummi", 78, 90, 1.9) + P("kurumi", 152, 92, 0.78) + P("gift", 30, 114, 0.75, { c: "#2f8f4a" }) },
-    { t: "Der Fiat holt den Baum", l: "holt den Christbaum mit dem Fiat Cabrio. Dach offen, der Baum fährt aufrecht auf dem Beifahrersitz mit.", m: "muss den Bus nehmen. Mit Golftasche. Der Busfahrer fragt, ob er zum Abschlag will.", s: P("fiat", 100, 108, 1.6) + P("tree", 104, 62, 0.8) },
-    { t: "Nächtliche Belagerung", l: "zockt nach Mitternacht heimlich AoE und baut eine Burg aus Lebkuchen.", m: "zockt nach Mitternacht heimlich GTA im Büro. Um zwei treffen sich beide am Kühlschrank und sagen nichts.", s: P("castle", 100, 104, 1.6) + P("L", 165, 96, 0.75) + P("glow", 40, 106, 0.6) },
-    { t: "Gefrierfach-Inventur", l: "macht Gefrierfach-Inventur: Korean-BBQ-Reste, drei Eiswürfel, ein verschollener Glowbie. Er ist sehr cool geworden.", m: "hat noch nie ins Gefrierfach geschaut und will wissen, wie der Glowbie da reinkam. Hauptverdächtiger: Donald, der Saugroboter.", s: '<rect x="55" y="40" width="90" height="86" rx="8" fill="#dfe8f5"/><rect x="62" y="48" width="76" height="70" rx="4" fill="#b8cbe6"/>' + P("glow", 100, 86, 1) + '<rect x="66" y="104" width="14" height="10" fill="#fff" opacity=".8"/><rect x="120" y="102" width="12" height="12" fill="#fff" opacity=".8"/>' },
-    { t: "Geschenke einpacken", l: "wundert sich schon jetzt, warum ihr Geschenk mit den Augen klimpert. Hummi ist versehentlich mit eingepackt.", m: "packt Geschenke ein. Donald, der Saugroboter, saugt das Geschenkband ein, Timmy sitzt auf der Schere.", s: P("gift", 90, 106, 1.6, { c: "#e2453c" }) + '<g transform="translate(90 74)">' + F.hummi().replace(/<ellipse rx="13" ry="17"[^>]*>(<ellipse[^>]*>)?/, "") + "</g>" + P("robo", 160, 118, 0.8) + P("timmy", 38, 112, 0.7) },
-    { t: "Heiligabend", l: "Alle auf dem Sofa: Hummi, Timmy, das Schweinderl, der Erpel, Donald (hat heute frei) und alle Glowbies im Baum. „Alle dürfen bleiben.“", m: "nach dem zweiten Bier: „Na gut. Einer darf bleiben.“ … „Frohe Weihnachten.“ Dann: „Nur noch ganz kurz eine Mission.“ Es ist Mitternacht.", s: '<rect x="20" y="96" width="160" height="28" rx="10" fill="#7d2621"/><rect x="14" y="84" width="20" height="40" rx="8" fill="#a8382f"/><rect x="166" y="84" width="20" height="40" rx="8" fill="#a8382f"/>' + P("tree", 178, 62, 0.7) + P("glow", 172, 50, 0.22) + P("glow", 184, 66, 0.22) + P("L", 66, 78, 0.8, { hat: 1 }) + P("M", 112, 78, 0.8) + P("hummi", 40, 92, 0.55) + P("pig", 138, 96, 0.5) + P("timmy", 92, 106, 0.45) + P("duck", 158, 92, 0.45) + P("robo", 100, 132, 0.6) + P("glow", 30, 50, 0.5) + P("glow", 100, 34, 0.6, { hat: 1 }) }
-  ];
-  const ORDER = [13, 5, 21, 9, 1, 17, 24, 11, 3, 15, 7, 19, 22, 2, 10, 18, 6, 14, 4, 20, 12, 8, 16, 23];
-  const $ = (id) => document.getElementById(id);
-  let opened = /* @__PURE__ */ new Set(), cheat = false;
-  try {
-    opened = new Set(JSON.parse(localStorage.getItem("gb-advent") || "[]"));
-    cheat = localStorage.getItem("gb-cheat") === "1";
-  } catch (e) {
-  }
-  let used = {}, hfound = [];
-  try {
-    used = JSON.parse(localStorage.getItem("gb-coupons") || "{}");
-    hfound = JSON.parse(localStorage.getItem("gb-hummi") || "[]");
-  } catch (e) {
-  }
-  const save = () => {
-    try {
-      localStorage.setItem("gb-coupons", JSON.stringify(used));
-      localStorage.setItem("gb-hummi", JSON.stringify(hfound));
-      localStorage.setItem("gb-advent", JSON.stringify([...opened]));
-      localStorage.setItem("gb-cheat", cheat ? "1" : "0");
-    } catch (e) {
-    }
-  };
-  const today = (() => {
-    try {
-      const p = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Berlin" }).format(/* @__PURE__ */ new Date()).split("-").map(Number);
-      return { m: p[1], d: p[2] };
-    } catch (e) {
-      const n = /* @__PURE__ */ new Date();
-      return { m: n.getMonth() + 1, d: n.getDate() };
-    }
-  })();
-  const may = (n) => cheat || today.m === 1 || today.m === 12 && today.d >= n;
-  $("bank").innerHTML = D + T(62, 30, 0.9, F.glow()) + T(332, 30, 0.75, F.glow({ hat: 1 })) + T(200, 36, 0.6, F.hummi()) + '<path d="M0 70 V38 Q30 22 62 34 Q100 18 140 36 Q180 26 220 40 Q262 24 300 36 Q340 20 370 34 Q390 30 400 36 V70Z" fill="url(#sn)"/><path d="M0 40 Q30 24 62 36 Q100 20 140 38 Q180 28 220 42 Q262 26 300 38 Q340 22 370 36 Q390 32 400 38" fill="none" stroke="#fff" stroke-width="2"/>';
-  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.body.insertAdjacentHTML("beforeend", Array.from({ length: 18 }, (_, i) => `<span class="twk" style="left:${(i * 53 + 7) % 100}%;top:${(i * 29 + 3) % 38}%;animation-delay:-${i * 0.37 % 3}s"></span>`).join(""));
-  const burst = (el) => {
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const r = el.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height / 2, c = ["#8dff6e", "#ffcf4a", "#ff8f80", "#fff"];
-    let h = "";
-    for (let i = 0; i < 14; i++) {
-      const a = i / 14 * 6.283, d = 40 + i % 3 * 18;
-      h += `<span class="burst" style="left:${cx}px;top:${cy}px;background:${c[i % 4]};--x:${Math.cos(a) * d}px;--y:${Math.sin(a) * d}px"></span>`;
-    }
-    const w = document.createElement("div");
-    w.innerHTML = h;
-    document.body.appendChild(w);
-    setTimeout(() => w.remove(), 900);
-  };
-  const grid = $("grid");
-  grid.innerHTML = ORDER.map((n) => `<button class="door${n === 24 ? " big" : ""}" data-n="${n}" aria-label="Türchen ${n}"><div class="inside">${svg(DAYS[n - 1].s)}</div><div class="leaf"><span class="snowcap"></span><b>${n}</b><i></i></div></button>`).join("");
-  const toast = (t) => {
-    const el = $("toast");
-    el.textContent = t;
-    el.classList.add("show");
-    clearTimeout(toast.h);
-    toast.h = setTimeout(() => el.classList.remove("show"), 2600);
-  };
-  const LOCK = ["M sagt: Geduld ist eine Tugend. Er hat sie beim Golf gelernt.", "Timmy sitzt davor. Grmpf.", "Hummi hält die Tür mit beiden Scheren zu.", "Donald, der Saugroboter, steht vor dem Türchen. Er lädt gerade.", "Noch zu. Die Glowbies dahinter kichern schon.", "M: „Moment, ich bin gerade mitten in einer GTA-Mission.“"];
-  let cur = 0;
-  grid.addEventListener("click", (e) => {
-    const b = e.target.closest(".door");
-    if (!b) return;
-    const n = +b.dataset.n;
-    if (!may(n)) {
-      toast(LOCK[n % LOCK.length]);
-      return;
-    }
-    if (!opened.has(n)) {
-      opened.add(n);
-      save();
-      render2();
-      setTimeout(() => burst(b), 300);
-      setTimeout(() => show2(n), 750);
-    } else show2(n);
-  });
-  const hide = () => {
-    $("ov").classList.remove("show");
-    document.body.classList.remove("party");
-  };
-  $("close").onclick = hide;
-  $("ov").addEventListener("click", (e) => {
-    if (e.target.id === "ov") hide();
-  });
-  $("prev").onclick = () => opened.has(cur - 1) && show2(cur - 1);
-  $("next").onclick = () => opened.has(cur + 1) && show2(cur + 1);
-  document.addEventListener("keydown", (e) => {
-    if ($("cred").classList.contains("show")) {
-      if (e.key === "Escape") $("credx").click();
-      return;
-    }
-    if ($("rd").classList.contains("show")) {
-      if (e.key === "Escape") $("rdc").click();
-      if (e.key === "ArrowLeft") $("rdl").click();
-      if (e.key === "ArrowRight") $("rdr").click();
-      return;
-    }
-    if (!$("ov").classList.contains("show")) return;
-    if (e.key === "Escape") hide();
-    if (e.key === "ArrowLeft") $("prev").click();
-    if (e.key === "ArrowRight") $("next").click();
-  });
-  const dayKey = (() => {
-    try {
-      return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Berlin" }).format(/* @__PURE__ */ new Date());
-    } catch (e) {
-      return (/* @__PURE__ */ new Date()).toISOString().slice(0, 10);
-    }
-  })();
-  const SPOTS = [["moon", "left:30%;top:28%;width:20px;height:20px"], ["house", "left:84%;top:-2%"], ["house", "left:-2%;top:46%"], ["house", "right:-2%;top:22%"], ["house", "left:44%;bottom:1%"], ["house", "left:8%;top:14%"], ["band", "right:6px;top:118px"], ["house", "right:1%;bottom:3%"], ["band", "left:46%;top:2px"]];
-  const HSVG = '<svg viewBox="-34 -36 68 66">' + F.hummi() + "</svg>";
-  const hcountTxt = () => {
-    const c = hfound.length;
-    $("hcount").textContent = c ? `Hummi gefunden: ${c}-mal` + (hfound.includes(dayKey) ? " (heute schon)" : "") : "Irgendwo versteckt sich heute Hummi …";
-  };
-  if (!hfound.includes(dayKey)) {
-    const sp = SPOTS[[...dayKey].reduce((a, c) => a + c.charCodeAt(0), 0) % SPOTS.length];
-    const host = sp[0] === "moon" ? $("moon") : sp[0] === "house" ? document.querySelector(".house") : document.querySelector(".band");
-    const b = document.createElement("button");
-    b.className = "hh";
-    b.setAttribute("aria-label", "Hummi");
-    b.style.cssText = sp[1];
-    b.innerHTML = HSVG;
-    host.appendChild(b);
-    b.addEventListener("click", (e) => {
-      e.stopPropagation();
-      if (hfound.includes(dayKey)) return;
-      hfound.push(dayKey);
-      save();
-      b.classList.add("got");
-      burst(b);
-      setTimeout(() => b.remove(), 700);
-      hcountTxt();
-      toast(["Gefunden! Hummi tut so, als hätte er nur kurz Luft geschnappt.", "Erwischt! Hummi war „gar nicht versteckt“.", "Hummi gefunden. Er möchte das nicht weiter kommentieren."][hfound.length % 3]);
-    });
-  }
-  hcountTxt();
-  $("moon").addEventListener("click", () => {
-    const m = $("moon");
-    m.classList.add("wink");
-    setTimeout(() => m.classList.remove("wink"), 900);
-    toast(["Der Mond zwinkert. Er weiß von den Glowbies.", "Der Mond sagt nichts. Aber er hat alles gesehen.", "Zwinker. Der Mond deckt L."][Math.floor(Math.random() * 3)]);
-  });
-  $("chim").addEventListener("click", () => {
-    const h = document.querySelector(".house");
-    const g = document.createElement("div");
-    g.className = "pop";
-    g.innerHTML = '<svg viewBox="-36 -40 72 76" width="44" height="44">' + D + F.glow({ hat: Math.random() < 0.5 }) + "</svg>";
-    h.appendChild(g);
-    setTimeout(() => g.remove(), 1500);
-    toast(["Ein Glowbie kommt durch den Schornstein. Der Weihnachtsmann ist es nicht.", "Hoppla, noch einer! M zählt mit.", "Glowbie-Lieferung per Schornstein. Keine Paketnummer, kein Verdacht."][Math.floor(Math.random() * 3)]);
-  });
-  let bankHits = 0;
-  $("bank").addEventListener("click", (e) => {
-    bankHits++;
-    if (bankHits < 3) {
-      toast(bankHits === 1 ? "Der Glowbie in der Schneewehe kichert." : "Der Glowbie formt etwas Rundes …");
-      return;
-    }
-    bankHits = 0;
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      toast("Schneeball! Treffer, versenkt.");
-      return;
-    }
-    const r = $("bank").getBoundingClientRect(), b = document.createElement("div");
-    b.className = "ball";
-    b.style.left = r.left + r.width * 0.15 + "px";
-    b.style.top = r.top + 10 + "px";
-    b.style.setProperty("--x", innerWidth / 2 - r.left - r.width * 0.15 - 17 + "px");
-    b.style.setProperty("--y", innerHeight * 0.45 - r.top - 27 + "px");
-    document.body.appendChild(b);
-    setTimeout(() => {
-      b.remove();
-      const sp = document.createElement("div");
-      sp.className = "splat";
-      document.body.appendChild(sp);
-      setTimeout(() => sp.remove(), 1700);
-      toast("Schneeball! Der Glowbie kichert sich weg.");
-    }, 600);
-  });
-  const CAST = [["Hummi", "als Hummi", "hummi"], ["L", "als L", "L"], ["M", "als M (und GTA-Spieler)", "M"], ["Timmy", "als grummelige Schildkröte", "timmy"], ["Das Schweinderl", "als Rentier wider Willen", "pig"], ["Der Wärmflaschen-Erpel", "als Bademeister", "duck"], ["Donald", "als Saugroboter (hat heute frei)", "robo"], ["Kurumi", "als Gaststar aus der Kruschtel-Kaizen-WG", "kurumi"], ["Die Glowbies", "als grüner Plastikschrott", "glow"]];
-  $("credbtn").addEventListener("click", () => {
-    const r = $("roll");
-    r.innerHTML = "<h3>Glowbies-Adventskalender</h3><p>Ein Weihnachtsfilm aus der WG</p>" + CAST.map((c) => `<svg viewBox="-60 -58 120 104">${D}<g filter="url(#ds)">${F[c[2]](c[2] === "L" || c[2] === "glow" ? { hat: 1 } : {})}</g></svg><p>${c[0]}</p><h4 style="margin-top:0">${c[1]}</h4>`).join("") + '<h4>Gastauftritt</h4><p>Kollege S</p><h4>Ton</h4><p>L mit Metal auf voller Lautstärke</p><h4>Catering</h4><p>Bier, Aperol, Korean-BBQ-Reste aus dem Gefrierfach</p><h4>Kein Glowbie kam bei den Dreharbeiten zu Schaden.</h4><h4>Donald wurde ausreichend geladen.</h4><h3>Frohe Weihnachten!</h3><p style="margin-bottom:60px">★ Ende ★</p>';
-    r.style.animation = "none";
-    void r.offsetWidth;
-    r.style.animation = "";
-    $("cred").classList.add("show");
-    $("credx").focus();
-  });
-  $("credx").addEventListener("click", () => $("cred").classList.remove("show"));
-  $("cvb").addEventListener("click", () => {
-    const d = /* @__PURE__ */ new Date();
-    used[cur] = d.getDate() + "." + (d.getMonth() + 1) + ".";
-    save();
-    const c = $("cv");
-    c.classList.add("used");
-    $("cvs").textContent = "Eingelöst " + used[cur];
-    burst($("cvb").closest(".coupon"));
-    toast("Gutschein eingelöst! Keine Widerrede.");
-  });
-  $("cheat").onclick = () => {
-    cheat = !cheat;
-    if (!cheat) {
-      opened = new Set([...opened].filter(may));
-    }
-    save();
-    render2();
-    toast(cheat ? "M: „Das ist Schummeln.“ L: „Das ist Vorfreude.“" : "Zurück zur ehrlichen Adventszeit.");
-  };
-  let rp = 0;
-  const rdraw = () => {
-    const g = DAYS[cur - 1].g;
-    $("rdt").textContent = g.t;
-    $("rdp").innerHTML = "<p>" + g.x[rp] + "</p>";
-    $("rdn").textContent = "Seite " + (rp + 1) + " von " + g.x.length;
-    $("rdl").disabled = rp === 0;
-    $("rdr").textContent = rp === g.x.length - 1 ? "Ende ✓" : "Weiter ›";
-    $("rdp").scrollTop = 0;
-  };
-  $("cgb").onclick = () => {
-    rp = 0;
-    rdraw();
-    $("rd").classList.add("show");
-    $("rdr").focus();
-  };
-  $("rdc").onclick = () => $("rd").classList.remove("show");
-  $("rdl").onclick = () => {
-    if (rp > 0) {
-      rp--;
-      rdraw();
-    }
-  };
-  $("rdr").onclick = () => {
-    const n = DAYS[cur - 1].g.x.length;
-    if (rp < n - 1) {
-      rp++;
-      rdraw();
-    } else $("rd").classList.remove("show");
-  };
-  {
-    let sx = null;
-    const pg = $("rdp");
-    pg.addEventListener("touchstart", (e) => {
-      sx = e.touches[0].clientX;
-    }, { passive: true });
-    pg.addEventListener("touchend", (e) => {
-      if (sx === null) return;
-      const dx = e.changedTouches[0].clientX - sx;
-      sx = null;
-      if (dx < -50) $("rdr").click();
-      else if (dx > 50) $("rdl").click();
-    });
-  }
-  document.addEventListener("contextmenu", (e) => e.preventDefault());
-  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    document.body.insertAdjacentHTML("beforeend", Array.from({ length: 28 }, (_, i) => `<span class="flake" style="left:${i * 37 % 100}%;animation-duration:${8 + i % 7}s;animation-delay:-${i * 1.3 % 9}s;width:${3 + i % 3 * 2}px;height:${3 + i % 3 * 2}px"></span>`).join(""));
-  }
-  render2();
+const D='<defs><radialGradient id="gg"><stop offset="0" stop-color="#d9ff9e"/><stop offset=".6" stop-color="#8dff6e"/><stop offset="1" stop-color="#3fbf3a"/></radialGradient><radialGradient id="hg" cx=".38" cy=".3" r=".75"><stop offset="0" stop-color="#ff8f80"/><stop offset=".55" stop-color="#e2453c"/><stop offset="1" stop-color="#a82822"/></radialGradient><radialGradient id="pg" cx=".38" cy=".3" r=".75"><stop offset="0" stop-color="#ffe0e9"/><stop offset=".55" stop-color="#ffb3c7"/><stop offset="1" stop-color="#e57f9c"/></radialGradient><radialGradient id="sk" cx=".4" cy=".32" r=".75"><stop offset="0" stop-color="#ffeadb"/><stop offset=".6" stop-color="#f5d0b0"/><stop offset="1" stop-color="#e0a985"/></radialGradient><radialGradient id="dk" cx=".38" cy=".3" r=".8"><stop offset="0" stop-color="#ffe9a0"/><stop offset=".6" stop-color="#ffc23a"/><stop offset="1" stop-color="#e8921c"/></radialGradient><radialGradient id="tg" cx=".4" cy=".25" r=".8"><stop offset="0" stop-color="#9cc25c"/><stop offset=".6" stop-color="#6b8e3a"/><stop offset="1" stop-color="#4a6524"/></radialGradient><radialGradient id="rg" cx=".4" cy=".3" r=".8"><stop offset="0" stop-color="#dfe5f0"/><stop offset="1" stop-color="#8a93a8"/></radialGradient><radialGradient id="shine" cx=".35" cy=".25" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><filter id="ds" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="2.2" stdDeviation="1.6" flood-color="#060c26" flood-opacity=".5"/></filter><radialGradient id="halo"><stop offset="0" stop-color="#8dff6e" stop-opacity=".55"/><stop offset="1" stop-color="#8dff6e" stop-opacity="0"/></radialGradient></defs>';
+const T=(x,y,s,b)=>`<g transform="translate(${x} ${y}) scale(${s})">${b}</g>`;
+const eyes=(dx,y,c='#0f1a3a')=>`<circle cx="${-dx}" cy="${y}" r="2.6" fill="${c}"/><circle cx="${dx}" cy="${y}" r="2.6" fill="${c}"/><circle cx="${-dx+.9}" cy="${y-.9}" r=".9" fill="#fff"/><circle cx="${dx+.9}" cy="${y-.9}" r=".9" fill="#fff"/>`;
+const hat=c=>`<path d="M-13 -13 Q0 -24 13 -13 L4 -36 Z" fill="${c}"/><rect x="-15" y="-16" width="30" height="6" rx="3" fill="#fff"/><circle cx="5" cy="-37" r="4" fill="#fff"/>`;
+const F={
+ glow:(o={})=>`<circle r="34" fill="url(#halo)"/><path d="M0 -18 Q3 -26 5 -31" stroke="#5fd34f" stroke-width="2.4" fill="none"/><circle cx="5.5" cy="-32" r="3.8" fill="#f1ff9a"/><ellipse rx="16" ry="18" fill="url(#gg)"/><ellipse cx="-5" cy="-8" rx="5" ry="3" fill="#fff" opacity=".45"/>${eyes(6,-2)}<path d="M-5 5 Q0 ${o.sad?2:10} 5 5" stroke="#0f1a3a" stroke-width="1.8" fill="none" stroke-linecap="round"/><circle cx="-10" cy="4" r="2.4" fill="#ff9aa8" opacity=".6"/><circle cx="10" cy="4" r="2.4" fill="#ff9aa8" opacity=".6"/>${o.hat?hat('#e2453c'):''}`,
+ hummi:(o={})=>`<path d="M-4 -16 Q-10 -30 -22 -34 M4 -16 Q10 -30 22 -34" stroke="#c22f28" stroke-width="1.6" fill="none"/><line x1="-5" y1="-15" x2="-7" y2="-24" stroke="#c22f28" stroke-width="2.4"/><line x1="5" y1="-15" x2="7" y2="-24" stroke="#c22f28" stroke-width="2.4"/><circle cx="-7" cy="-26" r="4" fill="#fff"/><circle cx="7" cy="-26" r="4" fill="#fff"/><circle cx="-6.5" cy="-26" r="2" fill="#111"/><circle cx="7.5" cy="-26" r="2" fill="#111"/><path d="M-14 -4 Q-24 -8 -26 -18 Q-34 -14 -30 -4 Q-26 2 -14 2Z" fill="url(#hg)"/><path d="M14 -4 Q24 -8 26 -18 Q34 -14 30 -4 Q26 2 14 2Z" fill="url(#hg)"/><circle cx="8" cy="-24" r="1" fill="#fff"/><circle cx="-6" cy="-24" r="1" fill="#fff"/><ellipse rx="13" ry="17" fill="url(#hg)"/><ellipse cx="-4" cy="-8" rx="5" ry="6" fill="url(#shine)"/><path d="M-9 4 H9 M-8 9 H8" stroke="#b32a24" stroke-width="1.6"/><path d="M-8 16 L0 26 L8 16Z" fill="#c9362f"/><path d="M-4 -6 Q0 -2 4 -6" stroke="#5a0f0c" stroke-width="1.6" fill="none"/>${o.shirt?'<path d="M-13 -2 H13 V10 H-13Z" fill="#1d4fa8"/><path d="M-13 3 H13" stroke="#fff" stroke-width="3"/>':''}${o.hat?hat('#2f8f3a'):''}`,
+ timmy:()=>`<ellipse cx="22" cy="2" rx="9" ry="8" fill="#9cc46a"/><path d="M17 -2 L26 -5" stroke="#3a4a1c" stroke-width="2"/><circle cx="24" cy="1" r="1.8" fill="#222"/><path d="M20 7 Q24 5 28 7" stroke="#3a4a1c" stroke-width="1.4" fill="none"/><ellipse cx="-12" cy="10" rx="5" ry="4" fill="#9cc46a"/><ellipse cx="10" cy="10" rx="5" ry="4" fill="#9cc46a"/><path d="M-22 8 Q-20 -20 0 -20 Q20 -20 20 8Z" fill="url(#tg)"/><ellipse cx="-6" cy="-12" rx="7" ry="4" fill="url(#shine)"/><path d="M-10 -17 L-4 -6 L6 -6 L11 -16 M-4 -6 L-8 7 M6 -6 L10 7 M-18 -4 L-8 -2 M18 -4 L10 -2" stroke="#4d6a26" stroke-width="2" fill="none"/>`,
+ pig:(o={})=>`<path d="M-14 -12 L-18 -24 L-6 -17Z M14 -12 L18 -24 L6 -17Z" fill="#f08aa7"/><circle r="18" fill="url(#pg)"/><ellipse cx="-6" cy="-9" rx="6" ry="4" fill="url(#shine)"/>${eyes(7,-5,'#3b1220')}<ellipse cy="5" rx="8" ry="6" fill="#f08aa7"/><circle cx="-3" cy="5" r="1.6" fill="#8a2c46"/><circle cx="3" cy="5" r="1.6" fill="#8a2c46"/>${o.antler?'<path d="M-10 -16 Q-16 -30 -24 -32 M-16 -26 L-22 -22 M10 -16 Q16 -30 24 -32 M16 -26 L22 -22" stroke="#8a5a2b" stroke-width="2.6" fill="none" stroke-linecap="round"/>':''}`,
+ duck:()=>`<rect x="-16" y="-6" width="30" height="26" rx="10" fill="url(#dk)"/><path d="M-10 4 H8 M-10 10 H8" stroke="#e08a12" stroke-width="2"/><circle cx="4" cy="-14" r="11" fill="url(#dk)"/><path d="M13 -14 L24 -11 L13 -8Z" fill="#ff7a1a"/><circle cx="6" cy="-17" r="2" fill="#222"/><rect x="-2" y="-30" width="10" height="6" rx="2" fill="#2f6fd1"/>`,
+ robo:()=>`<ellipse cy="6" rx="26" ry="9" fill="#2b2f3a"/><ellipse rx="26" ry="9" fill="url(#rg)"/><ellipse cy="-1" rx="18" ry="5.5" fill="#b9c1d1"/><circle cx="10" cy="0" r="2" fill="#5fff7a"/>${eyes(5,-1,'#222')}`,
+ L:(o={})=>`<path d="M-16 40 Q-16 14 0 14 Q16 14 16 40Z" fill="${o.shirt||'#e2453c'}"/><circle cy="0" r="14" fill="url(#sk)"/><circle cx="-8" cy="5" r="2.6" fill="#ff9aa8" opacity=".55"/><circle cx="8" cy="5" r="2.6" fill="#ff9aa8" opacity=".55"/><path d="M-14 -2 Q-14 -16 0 -16 Q14 -16 14 -2 Q8 -10 0 -10 Q-8 -10 -14 -2Z" fill="#f2cf6e"/><circle cy="-20" r="7" fill="#f2cf6e"/>${eyes(5,1,'#2a1d10')}<path d="M-5 6 Q0 10 5 6" stroke="#8a3d2a" stroke-width="1.6" fill="none"/>${o.hat?'<g transform="translate(0 -6)">'+hat('#e2453c')+'</g>':''}`,
+ M:(o={})=>`<path d="M-17 40 Q-17 14 0 14 Q17 14 17 40Z" fill="#1d4fa8"/><path d="M-17 28 H17" stroke="#fff" stroke-width="4"/><circle r="14" fill="url(#sk)"/><circle cx="-8" cy="5" r="2.4" fill="#ff9aa8" opacity=".45"/><circle cx="8" cy="5" r="2.4" fill="#ff9aa8" opacity=".45"/><path d="M-14 -3 Q-13 -16 0 -16 Q13 -16 14 -3 Q10 -9 0 -9 Q-10 -9 -14 -3Z" fill="#e8c260"/>${eyes(5,1,'#2a1d10')}<path d="${o.grump?'M-5 8 Q0 5 5 8':'M-5 6 Q0 10 5 6'}" stroke="#7a3a26" stroke-width="1.6" fill="none"/>${o.moose?'<path d="M-10 -12 Q-22 -20 -24 -30 M-18 -18 L-26 -20 M10 -12 Q22 -20 24 -30 M18 -18 L26 -20" stroke="#8a5a2b" stroke-width="3" fill="none" stroke-linecap="round"/>':''}${o.pad?'<g transform="translate(0 26)"><path d="M-14 -5 H14 Q20 -5 20 2 Q20 8 14 6 L9 3 H-9 L-14 6 Q-20 8 -20 2 Q-20 -5 -14 -5Z" fill="#20232c"/><circle cx="-10" cy="0" r="2" fill="#555c6e"/><circle cx="9" cy="-1" r="1.4" fill="#5fd3ff"/><circle cx="12" cy="1.5" r="1.4" fill="#ff6b5e"/></g>':''}`,
+ kurumi:()=>`<g transform="translate(-56 -62)"><path d="M70 96C102 94 108 52 90 34C80 24 64 28 68 42C72 53 88 50 86 63C84 74 72 78 66 88Z" fill="#c56a3a"/><path d="M74 90c20-4 26-30 14-46" stroke="#e8a46a" stroke-width="4" fill="none" stroke-linecap="round"/><ellipse cx="49" cy="99" rx="8" ry="4" fill="#a65530"/><ellipse cx="63" cy="99" rx="7" ry="3.6" fill="#a65530"/><ellipse cx="54" cy="78" rx="18" ry="21" fill="#d27b45"/><ellipse cx="54" cy="83" rx="11" ry="14" fill="#f3d9b8"/><path d="M38 38L39 20L48 32Z" fill="#c56a3a"/><path d="M70 37L70 19L61 31Z" fill="#c56a3a"/><circle cx="54" cy="46" r="17" fill="#d27b45"/><ellipse cx="54" cy="54" rx="10" ry="7.5" fill="#f3d9b8"/><path d="M44 47q3.5-4 7 0M57 47q3.5-4 7 0" stroke="#3a2a26" stroke-width="2.6" fill="none" stroke-linecap="round"/><circle cx="41" cy="54" r="3.4" fill="#c97a7e" fill-opacity=".55"/><circle cx="67" cy="54" r="3.4" fill="#c97a7e" fill-opacity=".55"/><ellipse cx="54" cy="52" rx="2.6" ry="2" fill="#3a2a26"/><path d="M49 56q5 5 10 0" stroke="#3a2a26" stroke-width="1.8" fill="#c97a7e" stroke-linecap="round"/><rect x="52" y="56" width="4" height="3.4" rx=".8" fill="#fff"/><ellipse cx="54" cy="70" rx="5.5" ry="6.2" fill="#e0a43a"/><path d="M48.5 66q5.5-5 11 0v-1.6q-5.5-4.6-11 0z" fill="#9a6a4e"/><ellipse cx="46" cy="70" rx="4.5" ry="3.5" fill="#c56a3a"/><ellipse cx="62" cy="70" rx="4.5" ry="3.5" fill="#c56a3a"/><path d="M38 61q16 8 32 0l1 6q-17 8-34 0z" fill="#2f6f6a"/><path d="M60 64l3 16 6-2-3-14z" fill="#2f6f6a"/><path d="M40 35q14-9 28 0q-4-14-14-17q-8 4-14 17z" fill="#c8483c"/><path d="M54 18q10-4 16 6" stroke="#c8483c" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="71" cy="26" r="3.6" fill="#fbf5ec"/><path d="M39 35.5q15-6 30 0" stroke="#fbf5ec" stroke-width="3.4" fill="none" stroke-linecap="round"/></g>`,
+ tree:()=>`<rect x="-4" y="30" width="8" height="10" fill="#6b4423"/><path d="M0 -36 L22 0 H10 L28 30 H-28 L-10 0 H-22Z" fill="#2f8f4a"/><path d="M0 -44 l3 6 7 1 -5 5 1 7 -6 -3 -6 3 1 -7 -5 -5 7 -1Z" fill="#ffcf4a"/>`,
+ gift:(o={})=>`<rect x="-16" y="-10" width="32" height="26" rx="3" fill="${o.c||'#2f6fd1'}"/><rect x="-18" y="-16" width="36" height="8" rx="2" fill="${o.c||'#2f6fd1'}"/><rect x="-3" y="-16" width="6" height="32" fill="#ffcf4a"/><path d="M0 -16 Q-12 -28 -12 -18 Q-10 -14 0 -16 Q12 -28 12 -18 Q10 -14 0 -16" fill="#ffcf4a"/>`,
+ star:()=>`<path d="M0 -14 l4 9 10 1 -8 7 2 10 -8 -5 -8 5 2 -10 -8 -7 10 -1Z" fill="#ffcf4a"/>`,
+ cookie:()=>`<path d="M0 -14 l4 9 10 1 -8 7 2 10 -8 -5 -8 5 2 -10 -8 -7 10 -1Z" fill="#c98a45" stroke="#8a5a2b" stroke-width="1.5"/><circle cx="-2" cy="0" r="1.4" fill="#fff"/><circle cx="3" cy="3" r="1.4" fill="#e2453c"/>`,
+ aperol:()=>`<path d="M-9 -16 H9 L6 10 H-6Z" fill="#ffffff" opacity=".35"/><path d="M-8 -8 H8 L6 10 H-6Z" fill="#ff7a1a"/><rect x="-1" y="10" width="2" height="8" fill="#ddd"/><rect x="-7" y="18" width="14" height="2" rx="1" fill="#ddd"/><circle cx="7" cy="-12" r="5" fill="#ffa53a" stroke="#fff" stroke-width="1"/>`,
+ beer:()=>`<rect x="-9" y="-12" width="18" height="26" rx="3" fill="#f4b528"/><path d="M9 -6 Q17 -6 17 2 Q17 8 9 8" stroke="#ddd" stroke-width="3" fill="none"/><path d="M-10 -12 Q-6 -20 0 -15 Q5 -21 10 -12Z" fill="#fff"/>`,
+ candle:()=>`<rect x="-4" y="-10" width="8" height="22" rx="2" fill="#fff3dc"/><path d="M0 -20 Q4 -14 0 -11 Q-4 -14 0 -20Z" fill="#ffcf4a"/>`,
+ ball:()=>`<circle r="7" fill="#fff"/><circle cx="-2" cy="-2" r="1" fill="#ccd"/><circle cx="2" cy="1" r="1" fill="#ccd"/><circle cx="-1" cy="3" r="1" fill="#ccd"/>`,
+ snowman:()=>`<circle cy="14" r="16" fill="#f7fbff"/><circle cy="-10" r="11" fill="#f7fbff"/><path d="M0 -10 L10 -8 L0 -7Z" fill="#ff7a1a"/><circle cx="-4" cy="-13" r="1.5" fill="#222"/><circle cx="3" cy="-13" r="1.5" fill="#222"/><rect x="-9" y="-28" width="18" height="10" fill="#222"/><rect x="-12" y="-20" width="24" height="3" fill="#222"/>`,
+ fiat:()=>`<path d="M-36 6 Q-34 -10 -18 -12 Q-10 -26 10 -24 Q24 -22 30 -10 Q38 -8 38 6Z" fill="#fff"/><path d="M-14 -12 Q-6 -21 8 -20 Q18 -19 22 -11Z" fill="#9fc3e6"/><circle cx="-20" cy="7" r="8" fill="#222"/><circle cx="22" cy="7" r="8" fill="#222"/><circle cx="-20" cy="7" r="3" fill="#bbb"/><circle cx="22" cy="7" r="3" fill="#bbb"/><circle cx="34" cy="-4" r="3" fill="#ffcf4a"/>`,
+ towel:()=>`<rect x="-24" y="-12" width="48" height="26" rx="3" fill="#2a5fc4"/><path d="M-24 -4 H24 M-24 6 H24" stroke="#fff" stroke-width="3"/>`,
+ house:()=>`<rect x="-20" y="-6" width="40" height="30" fill="#c98a45"/><path d="M-26 -4 L0 -28 L26 -4Z" fill="#8a5a2b"/><path d="M-26 -4 L0 -28 L26 -4" stroke="#fff" stroke-width="3" fill="none" stroke-dasharray="3 3"/><rect x="-5" y="8" width="10" height="16" fill="#6b4423"/><circle cx="-12" cy="4" r="3" fill="#e2453c"/><circle cx="12" cy="4" r="3" fill="#2f8f4a"/>`,
+ castle:()=>`<rect x="-24" y="-10" width="48" height="30" fill="#c98a45"/><path d="M-24 -10 v-8 h8 v8 h8 v-8 h8 v8 h8 v-8 h8 v8 h8 v-8 h-0" fill="#c98a45" stroke="#8a5a2b" stroke-width="2"/><rect x="-6" y="4" width="12" height="16" rx="6" fill="#6b4423"/><path d="M-20 0 H20" stroke="#fff" stroke-width="2" stroke-dasharray="3 3"/>`,
+ sock:()=>`<path d="M-6 -18 H8 V6 Q8 16 -2 16 H-14 Q-20 16 -20 10 Q-20 4 -12 4 H-6Z" fill="#e2453c"/><rect x="-7" y="-20" width="16" height="6" fill="#fff"/><circle cx="1" cy="-4" r="3" fill="#ffcf4a"/>`,
+ tv:()=>`<rect x="-28" y="-20" width="56" height="36" rx="4" fill="#222"/><rect x="-24" y="-16" width="48" height="28" fill="#3a2a5a"/><rect x="-6" y="16" width="12" height="6" fill="#222"/>`,
+ ribbon:()=>`<path d="M-30 0 Q-15 -14 0 0 Q15 14 30 0" stroke="#ffcf4a" stroke-width="4" fill="none"/>`
+};
+let BI=0;const P=(n,x,y,s=1,o)=>T(x,y,s,`<g filter="url(#ds)"><g class="bob" style="animation-delay:-${((BI++)*0.7)%3.2}s">${F[n](o)}</g></g>`);
+const ground='<defs><linearGradient id="sn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c9d8f5"/></linearGradient></defs><ellipse cx="100" cy="134" rx="124" ry="24" fill="#b9c9ee"/><ellipse cx="100" cy="129" rx="114" ry="15" fill="url(#sn)"/><circle cx="40" cy="126" r="1.2" fill="#fff"/><circle cx="150" cy="124" r="1" fill="#fff"/><circle cx="96" cy="131" r="1.1" fill="#fff"/>';
+const sky=n=>Array.from({length:n},(_,i)=>`<circle cx="${(i*47)%200}" cy="${(i*29)%70+6}" r="${i%3?1:1.6}" fill="#fff" opacity=".8"/>`).join('');
+const svg=b=>`<svg viewBox="0 0 200 140" aria-hidden="true">${D}${sky(12)}${ground}${b}</svg>`;
+
+const DAYS=[
+ {t:'Der erste Glowbie',l:'setzt einen Glowbie mit Weihnachtsmütze ins Küchenfenster. „Das ist Deko, keine Neuanschaffung.“',m:'„Grüner Plastikschrott mit Mütze bleibt grüner Plastikschrott.“ Er schaut trotzdem zweimal hin.',s:P('glow',100,92,1.5,{hat:1})+P('M',165,96,.9,{grump:1})},
+ {t:'Adventskranz, Hummer-Edition',h:{t:'Hummer-Socken für kalte Adventsfüße',d:'Zwei Paar Damensocken mit Hummern und Krabben (Foozys) bei eBay. Der Händler sitzt in den USA, also beim Bestellen den Versand nach Deutschland prüfen.',u:'https://www.ebay.de/itm/254612412366'},l:'setzt Hummi in die Mitte des Adventskranzes. Er bewacht die Kerzen und zählt mit den Scheren bis Weihnachten mit.',m:'zündet die erste Kerze an und fragt, ob Hummi brennbar ist. L schaut ihn sehr, sehr lange an.',s:P('candle',55,104)+P('candle',80,98)+P('candle',120,98)+P('candle',145,104)+'<ellipse cx="100" cy="114" rx="58" ry="10" fill="#2f8f4a"/>'+P('hummi',100,92,1.1)},
+ {t:'Der Glowbie-Baum',h:{t:'Hummer für den Christbaum',d:'Bei H&M Home gibt es einen roten Hummer-Anhänger mit Pailletten und Perlen. Hier ist ein Artikel dazu.',u:'https://www.desired.de/lifestyle/vergiss-langweilige-kugeln-h-m-home-hat-die-schoenste-deko-fuer-deinen-weihnachtsbaum--01K9CEJPSTS5KVBRW8KRA10D3Q'},l:'hängt Glowbies statt Kugeln in den Baum. Er leuchtet jetzt auch ohne Strom.',m:'„Ich gebe zu: Das spart Stromkosten.“ Das Netteste, was er je über Glowbies gesagt hat.',s:P('tree',100,88,1.7)+P('glow',88,86,.32)+P('glow',112,100,.32)+P('glow',96,112,.32)+P('glow',104,70,.3)+P('glow',122,118,.3)+P('glow',76,116,.3)},
+ {t:'Plätzchen mit Doublebass',l:'backt Plätzchen mit Metal auf voller Lautstärke und knetet im Takt. Ausstechform: natürlich Hummer.',m:'bekommt die Sterne. Er isst sie im Call und hat seitdem Krümel im Headset.',s:P('L',60,92,1)+P('cookie',115,108)+P('cookie',145,112)+P('cookie',130,92,.8)+P('hummi',170,104,.6)},
+ {t:'Donald glitzert',l:'findet, Donald, der Saugroboter, ist jetzt festlicher als die ganze Wohnung: Er hat das Lametta eingesaugt und zieht eine Glitzerspur hinter sich her.',m:'will Donald auf der Driving Range zum Bälle-Einsammeln einsetzen. Mit dem Lametta findet man ihn dort wenigstens wieder.',s:P('robo',100,110,1.6)+P('star',60,70,.6)+P('star',140,60,.5)+P('star',120,82,.4)+P('star',75,92,.35)},
+ {t:'Nikolaus!',l:'findet im Stiefel einen Schokohummer. Sie war es nicht, sagt sie.',m:'findet im Golfschuh einen Glowbie. Er war es nicht, sagt er. Hummi schaut sehr unschuldig an die Decke.',s:P('glow',70,100,1.1,{hat:1})+P('gift',130,108,1.2,{c:'#e2453c'})+P('hummi',170,100,.7)},
+ {t:'Weihnachtsmarkt',v:{f:'von Kollege S für L',t:'Einmal Aperol, ausgegeben von Kollege S. Mit extra Orangenscheibe.'},l:'bestellt Aperol-Punsch, den es nicht gibt, und bekommt ihn trotzdem. Dazu eine Hummer-Kugel aus Glas, „für den Baum“.',m:'erklärt dem Standbetreiber seinen Golfschwung und bestellt dann ein Bier. Am Glühweinstand. Er bekommt es.',s:P('L',60,92)+P('aperol',90,104,1)+P('beer',118,106,1)+P('M',150,92)},
+ {t:'Adventsspiel auf der Alm',l:'hat Hummi Trikot und Weihnachtsmütze gleichzeitig angezogen. Bei jedem Arminia-Tor fliegt er einmal durchs Wohnzimmer.',m:'„Das ist kein Kuscheltier, das ist ein Glücksbringer.“ Er fängt ihn jedes Mal.',s:P('hummi',100,96,1.5,{shirt:1})+P('M',160,96,.85)+P('ball',40,100,1)},
+ {t:'Wunschzettel',l:'wünscht sich „irgendwas mit Hummer“. Die Glowbies haben heimlich auch einen Zettel geschrieben. Darauf steht nur: „Mehr.“',m:'wünscht sich einen neuen Driver und „vier Stunden GTA, in denen mich keiner anspricht“.',s:'<rect x="70" y="34" width="60" height="80" rx="4" fill="#fff3dc" transform="rotate(-5 100 74)"/><path d="M80 52 H120 M80 64 H118 M80 76 H112" stroke="#a8382f" stroke-width="3" transform="rotate(-5 100 74)"/>'+P('glow',150,104,.9)+P('glow',45,106,.7)},
+ {t:'Paket-Alarm',v:{f:'von Kollege S für L',t:'Eine Shopping-Tour mit Kollege S. S trägt die Tüten und erzählt M kein Wort.'},l:'Elf Pakete diese Woche. „Das sind alles Geschenke. Für dich.“ Eins davon blinzelt.',m:'merkt nichts. Arminia spielt, das Bier steht bereit, und in der Halbzeit ist „keine Zeit für Pakete“.',s:P('gift',70,108,1.3,{c:'#2f6fd1'})+P('gift',125,110,1.1,{c:'#e2453c'})+P('glow',98,78,.8)+P('M',160,92,.8)+P('beer',188,112,.7)},
+ {t:'Schweinderl, das Rentier',l:'hat dem Schweinderl im Flur ein Geweih aus Pfeifenreinigern gebastelt. Es zieht ab sofort den Schlitten. Theoretisch.',m:'stolpert nachts über das Rentier-Schweinderl und entschuldigt sich bei ihm.',s:P('pig',100,96,1.6,{antler:1})},
+ {t:'Schaumbad mit Erpel',g:{h:'Wink mit dem Hummerschwanz: L soll mehr lesen. Hinter diesem Türchen fängt sie schon mal an, im Schaumbad, mit einer kleinen Hummergeschichte.',t:'Hinnerk und das Buch im Sand',x:['Tief unten in der Nordsee wohnte Hinnerk, ein Hummer mit sehr langen Fühlern und sehr wenig Geduld. Die anderen Hummer sammelten Muscheln. Hinnerk sammelte Langeweile.','Eines Nachts sank etwas Eckiges durchs Wasser und landete direkt vor seiner Höhle: ein Buch. Jemand hatte es von der Fähre fallen lassen, Seite 37 war mit einem Kassenbon markiert.','Hinnerk hatte noch nie gelesen. Er versuchte es mit der linken Schere. Die Seite riss. Er versuchte es mit der rechten. Die nächste Seite riss auch. Dann nahm er die Fühler, ganz vorsichtig, und blätterte um.','Es war eine Geschichte über einen Leuchtturm, der jeden Abend für jemanden leuchtete, den er nie gesehen hatte. Hinnerk las sie dreimal. Dann las er sie dem Seestern vor, dem Taschenkrebs und einer sehr skeptischen Scholle.','Am vierten Abend saßen zwanzig Tiere vor seiner Höhle. Am zehnten waren es hundert. Die Scholle kam jeden Abend und tat so, als wäre sie nur zufällig da.','Hinnerk sammelt seitdem keine Langeweile mehr, nur noch Bücher, die von Fähren fallen. Und die Seite mit dem Kassenbon liest er immer zuletzt. Das Beste hebt man sich auf.']},l:'liegt im Rituals-Schaumbad. Der Wärmflaschen-Erpel thront auf dem Wannenrand und überwacht alles. Timmy grummelt aus dem Flur.',m:'will auch baden. Der Erpel lässt ihn nicht. M duscht.',s:'<rect x="40" y="96" width="120" height="30" rx="14" fill="#fff"/><circle cx="60" cy="96" r="9" fill="#fff"/><circle cx="80" cy="92" r="11" fill="#fff"/><circle cx="104" cy="94" r="9" fill="#fff"/><circle cx="128" cy="92" r="10" fill="#fff"/>'+P('duck',150,82,1.2)},
+ {t:'Timmy und der Pulli',l:'hat Timmy einen Weihnachtspulli gestrickt, mit Loch für den Kopf. Timmy: „Grmpf.“ Er trägt ihn trotzdem.',m:'will auch einen Pulli. L strickt ihm einen. Mit Hummer drauf. Er trägt ihn trotzdem.',s:P('timmy',100,104,1.8)+P('star',150,40,.8)},
+ {t:'Das Handtuch-Drama',l:'legt Ms Check24-Handtuch als Baumdecke unter den Christbaum. „Es passt farblich!“',m:'sagt den Rest des Tages nichts. Donald, der Saugroboter, hat sich vorsichtshalber unter dem Sofa geparkt.',s:P('towel',100,116,1.6)+P('tree',100,74,1)+P('M',165,96,.85,{grump:1})},
+ {t:'Call mit Elchmütze',l:'hört aus dem Büro, wie M im Chef-Call „Ho ho ho“ sagt, und kritzelt einen Hummer mit Elchgeweih auf ihren Block.',m:'trägt im Weihnachts-Call eine Elchmütze und unterm Tisch den Controller: „Man kann GTA nicht pausieren, wenn man verfolgt wird.“ (Doch, kann man.)',s:P('tv',100,80,2)+P('M',100,82,.9,{moose:1,pad:1})},
+ {t:'Tatort Lebkuchenhaus',l:'schaut eine True-Crime-Doku über ein Lebkuchenhaus, dem nachts ein Fenster fehlte. Hauptverdächtiger: M.',m:'hat Krümel am Pulli, aber ein Alibi: Er war die ganze Nacht auf der Driving Range. Im Dezember. Im Dunkeln.',s:P('house',100,98,1.7)+P('L',165,96,.8)},
+ {t:'Golf im Schnee',l:'schaut mit Aperol vom Fenster aus zu, wie M im Schnee seinen Schwung übt.',m:'Der Ball ist weg. Für immer. Er ist weiß. Der Schnee ist auch weiß. Der Schneemann schweigt.',s:P('snowman',150,96,1.2)+P('M',60,96)+P('ball',105,122,.8)},
+ {t:'Lichterkette gegen Glowbies',l:'Die Glowbies leuchten heller als Ms neue Lichterkette. Sie wissen das und lächeln sehr zufrieden.',m:'hat zum Aufhängen 40 Minuten und zwei Bier gebraucht. „Die Lichterkette hat sich von selbst verknotet.“',s:P('ribbon',100,58,2)+P('glow',50,100,.9)+P('glow',100,96,1.1)+P('glow',150,100,.9)},
+ {t:'Wichteln mit Kollege S',v:{f:'von Kollege S für L',t:'Ein Ausmist-Seminar mit Kollege S. Kurumi kommt als Assistentin mit, Hummer-Deko ist von der Prüfung ausgenommen.'},l:'Wichteln mit Kollege S: Er hat L gezogen und schenkt ihr einen riesigen Kuschelhummer. Hummi ist skeptisch, er ist nur halb so groß. Dafür darf S ihr danach beim Ausmisten in der Wohnung helfen, und Kurumi hilft beim Kruschteln mit.',m:'bekommt beim Firmenwichteln einen Kaffeebecher. Seinen eigenen. Er hatte ihn seit Oktober gesucht.',s:P('hummi',78,90,1.9)+P('kurumi',152,92,.78)+P('gift',30,114,.75,{c:'#2f8f4a'})},
+ {t:'Der Fiat holt den Baum',l:'holt den Christbaum mit dem Fiat Cabrio. Dach offen, der Baum fährt aufrecht auf dem Beifahrersitz mit.',m:'muss den Bus nehmen. Mit Golftasche. Der Busfahrer fragt, ob er zum Abschlag will.',s:P('fiat',100,108,1.6)+P('tree',104,62,.8)},
+ {t:'Nächtliche Belagerung',l:'zockt nach Mitternacht heimlich AoE und baut eine Burg aus Lebkuchen.',m:'zockt nach Mitternacht heimlich GTA im Büro. Um zwei treffen sich beide am Kühlschrank und sagen nichts.',s:P('castle',100,104,1.6)+P('L',165,96,.75)+P('glow',40,106,.6)},
+ {t:'Gefrierfach-Inventur',l:'macht Gefrierfach-Inventur: Korean-BBQ-Reste, drei Eiswürfel, ein verschollener Glowbie. Er ist sehr cool geworden.',m:'hat noch nie ins Gefrierfach geschaut und will wissen, wie der Glowbie da reinkam. Hauptverdächtiger: Donald, der Saugroboter.',s:'<rect x="55" y="40" width="90" height="86" rx="8" fill="#dfe8f5"/><rect x="62" y="48" width="76" height="70" rx="4" fill="#b8cbe6"/>'+P('glow',100,86,1)+'<rect x="66" y="104" width="14" height="10" fill="#fff" opacity=".8"/><rect x="120" y="102" width="12" height="12" fill="#fff" opacity=".8"/>'},
+ {t:'Geschenke einpacken',l:'wundert sich schon jetzt, warum ihr Geschenk mit den Augen klimpert. Hummi ist versehentlich mit eingepackt.',m:'packt Geschenke ein. Donald, der Saugroboter, saugt das Geschenkband ein, Timmy sitzt auf der Schere.',s:P('gift',90,106,1.6,{c:'#e2453c'})+'<g transform="translate(90 74)">'+F.hummi().replace(/<ellipse rx="13" ry="17"[^>]*>(<ellipse[^>]*>)?/,'')+'</g>'+P('robo',160,118,.8)+P('timmy',38,112,.7)},
+ {t:'Heiligabend',l:'Alle auf dem Sofa: Hummi, Timmy, das Schweinderl, der Erpel, Donald (hat heute frei) und alle Glowbies im Baum. „Alle dürfen bleiben.“',m:'nach dem zweiten Bier: „Na gut. Einer darf bleiben.“ … „Frohe Weihnachten.“ Dann: „Nur noch ganz kurz eine Mission.“ Es ist Mitternacht.',s:'<rect x="20" y="96" width="160" height="28" rx="10" fill="#7d2621"/><rect x="14" y="84" width="20" height="40" rx="8" fill="#a8382f"/><rect x="166" y="84" width="20" height="40" rx="8" fill="#a8382f"/>'+P('tree',178,62,.7)+P('glow',172,50,.22)+P('glow',184,66,.22)+P('L',66,78,.8,{hat:1})+P('M',112,78,.8)+P('hummi',40,92,.55)+P('pig',138,96,.5)+P('timmy',92,106,.45)+P('duck',158,92,.45)+P('robo',100,132,.6)+P('glow',30,50,.5)+P('glow',100,34,.6,{hat:1})}
+];
+const ORDER=[13,5,21,9,1,17,24,11,3,15,7,19,22,2,10,18,6,14,4,20,12,8,16,23];
+const $=id=>document.getElementById(id);
+let opened=new Set(),cheat=false;
+try{opened=new Set(JSON.parse(localStorage.getItem('gb-advent')||'[]'));cheat=localStorage.getItem('gb-cheat')==='1'}catch(e){}
+let used={},hfound=[];try{used=JSON.parse(localStorage.getItem('gb-coupons')||'{}');hfound=JSON.parse(localStorage.getItem('gb-hummi')||'[]')}catch(e){}
+const save=()=>{try{localStorage.setItem('gb-coupons',JSON.stringify(used));localStorage.setItem('gb-hummi',JSON.stringify(hfound));localStorage.setItem('gb-advent',JSON.stringify([...opened]));localStorage.setItem('gb-cheat',cheat?'1':'0')}catch(e){}};
+const today=(()=>{try{const p=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Berlin'}).format(new Date()).split('-').map(Number);return {m:p[1],d:p[2]}}catch(e){const n=new Date();return {m:n.getMonth()+1,d:n.getDate()}}})();
+const may=n=>cheat||today.m===1||(today.m===12&&today.d>=n);
+$('bank').innerHTML=D+T(62,30,.9,F.glow())+T(332,30,.75,F.glow({hat:1}))+T(200,36,.6,F.hummi())+'<path d="M0 70 V38 Q30 22 62 34 Q100 18 140 36 Q180 26 220 40 Q262 24 300 36 Q340 20 370 34 Q390 30 400 36 V70Z" fill="url(#sn)"/><path d="M0 40 Q30 24 62 36 Q100 20 140 38 Q180 28 220 42 Q262 26 300 38 Q340 22 370 36 Q390 32 400 38" fill="none" stroke="#fff" stroke-width="2"/>';if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.body.insertAdjacentHTML('beforeend',Array.from({length:18},(_,i)=>`<span class="twk" style="left:${(i*53+7)%100}%;top:${(i*29+3)%38}%;animation-delay:-${(i*.37)%3}s"></span>`).join(''));const burst=el=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const r=el.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2,c=['#8dff6e','#ffcf4a','#ff8f80','#fff'];let h='';for(let i=0;i<14;i++){const a=i/14*6.283,d=40+(i%3)*18;h+=`<span class="burst" style="left:${cx}px;top:${cy}px;background:${c[i%4]};--x:${Math.cos(a)*d}px;--y:${Math.sin(a)*d}px"></span>`}const w=document.createElement('div');w.innerHTML=h;document.body.appendChild(w);setTimeout(()=>w.remove(),900)};const grid=$('grid');
+grid.innerHTML=ORDER.map(n=>`<button class="door${n===24?' big':''}" data-n="${n}" aria-label="Türchen ${n}"><div class="inside">${svg(DAYS[n-1].s)}</div><div class="leaf"><span class="snowcap"></span><b>${n}</b><i></i></div></button>`).join('');
+const toast=t=>{const el=$('toast');el.textContent=t;el.classList.add('show');clearTimeout(toast.h);toast.h=setTimeout(()=>el.classList.remove('show'),2600)};
+const LOCK=['M sagt: Geduld ist eine Tugend. Er hat sie beim Golf gelernt.','Timmy sitzt davor. Grmpf.','Hummi hält die Tür mit beiden Scheren zu.','Donald, der Saugroboter, steht vor dem Türchen. Er lädt gerade.','Noch zu. Die Glowbies dahinter kichern schon.','M: „Moment, ich bin gerade mitten in einer GTA-Mission.“'];
+function render(){
+  for(const b of grid.children){const n=+b.dataset.n;b.classList.toggle('open',opened.has(n));b.classList.toggle('locked',!may(n))}
+  const c=opened.size;$('count').textContent=c===24?'Alle 24 Türchen offen – Frohe Weihnachten!':`${c} von 24 Türchen offen`;
+  $('dots').innerHTML=Array.from({length:24},(_,i)=>`<s class="${i<c?'on':''}"></s>`).join('');
+  const ch=$('cheat');ch.textContent='Schummel-Modus: '+(cheat?'an':'aus');ch.classList.toggle('on',cheat);ch.setAttribute('aria-pressed',cheat);
+  $('note').textContent=today.m===12?`Heute ist der ${today.d}. Dezember. Ab dem 1. Dezember geht jeden Tag ein Türchen auf.`.replace('Ab dem 1. Dezember geht','Jeden Tag geht'):'Ab dem 1. Dezember geht jeden Tag ein Türchen auf. Bis dahin hilft nur der Schummel-Modus.';
+  const bulbs=$('bulbs');if(!bulbs.childElementCount){const w=document.getElementById('wire'),L=w.getTotalLength();bulbs.innerHTML=Array.from({length:13},(_,i)=>{const p=w.getPointAtLength(L*(i+.5)/13),c=['#8dff6e','#ff6b5e','#ffcf4a'][i%3];return `<circle cx="${p.x}" cy="${p.y+7}" r="11" fill="${c}" opacity=".25"/><circle cx="${p.x}" cy="${p.y+7}" r="5.5" fill="${c}"/>`}).join('')}
+}
+let cur=0;
+function show(n){cur=n;const d=DAYS[n-1];$('cp').innerHTML=svg(d.s);$('ct').innerHTML=`<em>${n}.</em> ${d.t}`;$('cl').textContent=d.l;$('cm').textContent=d.m;const g=$('cg');if(d.g){$('cgh').textContent=d.g.h;$('cgt').textContent=d.g.t;$('cgb').textContent='Geschichte lesen ('+d.g.x.length+' kurze Seiten)';g.style.display='block'}else g.style.display='none';const cvv=$('cv');if(d.v){$('cvf').textContent=d.v.f;$('cvt').textContent=d.v.t;cvv.classList.toggle('used',!!used[n]);$('cvs').textContent=used[n]?'Eingelöst '+used[n]:'';cvv.style.display='block'}else cvv.style.display='none';$('ov').querySelector('.card').classList.toggle('party',n===24);$('credbtn').style.display=n===24?'block':'none';document.body.classList.toggle('party',n===24);const f=$('cf');if(d.h){f.href=d.h.u;$('cft').textContent=d.h.t;$('cfd').textContent=d.h.d+' Preis und Verfügbarkeit stehen im Shop.';f.style.display='grid'}else f.style.display='none';$('ov').classList.add('show');$('prev').disabled=!opened.has(n-1);$('next').disabled=!opened.has(n+1);$('close').focus()}
+grid.addEventListener('click',e=>{const b=e.target.closest('.door');if(!b)return;const n=+b.dataset.n;
+  if(!may(n)){toast(LOCK[n%LOCK.length]);return}
+  if(!opened.has(n)){opened.add(n);save();render();setTimeout(()=>burst(b),300);setTimeout(()=>show(n),750)}else show(n)});
+const hide=()=>{$('ov').classList.remove('show');document.body.classList.remove('party')};
+$('close').onclick=hide;$('ov').addEventListener('click',e=>{if(e.target.id==='ov')hide()});
+$('prev').onclick=()=>opened.has(cur-1)&&show(cur-1);$('next').onclick=()=>opened.has(cur+1)&&show(cur+1);
+document.addEventListener('keydown',e=>{if($('cred').classList.contains('show')){if(e.key==='Escape')$('credx').click();return}if($('rd').classList.contains('show')){if(e.key==='Escape')$('rdc').click();if(e.key==='ArrowLeft')$('rdl').click();if(e.key==='ArrowRight')$('rdr').click();return}if(!$('ov').classList.contains('show'))return;if(e.key==='Escape')hide();if(e.key==='ArrowLeft')$('prev').click();if(e.key==='ArrowRight')$('next').click()});
+
+/* ---- Hummi versteckt sich jeden Tag woanders ---- */
+const dayKey=(()=>{try{return new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Berlin'}).format(new Date())}catch(e){return new Date().toISOString().slice(0,10)}})();
+const SPOTS=[['moon','left:30%;top:28%;width:20px;height:20px'],['house','left:84%;top:-2%'],['house','left:-2%;top:46%'],['house','right:-2%;top:22%'],['house','left:44%;bottom:1%'],['house','left:8%;top:14%'],['band','right:6px;top:118px'],['house','right:1%;bottom:3%'],['band','left:46%;top:2px']];
+const HSVG='<svg viewBox="-34 -36 68 66">'+F.hummi()+'</svg>';
+const hcountTxt=()=>{const c=hfound.length;$('hcount').textContent=c?`Hummi gefunden: ${c}-mal`+(hfound.includes(dayKey)?' (heute schon)':''):'Irgendwo versteckt sich heute Hummi …'};
+if(!hfound.includes(dayKey)){const sp=SPOTS[[...dayKey].reduce((a,c)=>a+c.charCodeAt(0),0)%SPOTS.length];const host=sp[0]==='moon'?$('moon'):sp[0]==='house'?document.querySelector('.house'):document.querySelector('.band');const b=document.createElement('button');b.className='hh';b.setAttribute('aria-label','Hummi');b.style.cssText=sp[1];b.innerHTML=HSVG;host.appendChild(b);b.addEventListener('click',e=>{e.stopPropagation();if(hfound.includes(dayKey))return;hfound.push(dayKey);save();b.classList.add('got');burst(b);setTimeout(()=>b.remove(),700);hcountTxt();toast(['Gefunden! Hummi tut so, als hätte er nur kurz Luft geschnappt.','Erwischt! Hummi war „gar nicht versteckt“.','Hummi gefunden. Er möchte das nicht weiter kommentieren.'][hfound.length%3])})}
+hcountTxt();
+/* ---- Kleine Überraschungen ---- */
+$('moon').addEventListener('click',()=>{const m=$('moon');m.classList.add('wink');setTimeout(()=>m.classList.remove('wink'),900);toast(['Der Mond zwinkert. Er weiß von den Glowbies.','Der Mond sagt nichts. Aber er hat alles gesehen.','Zwinker. Der Mond deckt L.'][Math.floor(Math.random()*3)])});
+$('chim').addEventListener('click',()=>{const h=document.querySelector('.house');const g=document.createElement('div');g.className='pop';g.innerHTML='<svg viewBox="-36 -40 72 76" width="44" height="44">'+D+F.glow({hat:Math.random()<.5})+'</svg>';h.appendChild(g);setTimeout(()=>g.remove(),1500);toast(['Ein Glowbie kommt durch den Schornstein. Der Weihnachtsmann ist es nicht.','Hoppla, noch einer! M zählt mit.','Glowbie-Lieferung per Schornstein. Keine Paketnummer, kein Verdacht.'][Math.floor(Math.random()*3)])});
+let bankHits=0;$('bank').addEventListener('click',e=>{bankHits++;if(bankHits<3){toast(bankHits===1?'Der Glowbie in der Schneewehe kichert.':'Der Glowbie formt etwas Rundes …');return}bankHits=0;if(matchMedia('(prefers-reduced-motion: reduce)').matches){toast('Schneeball! Treffer, versenkt.');return}const r=$('bank').getBoundingClientRect(),b=document.createElement('div');b.className='ball';b.style.left=(r.left+r.width*.15)+'px';b.style.top=(r.top+10)+'px';b.style.setProperty('--x',(innerWidth/2-r.left-r.width*.15-17)+'px');b.style.setProperty('--y',(innerHeight*.45-r.top-27)+'px');document.body.appendChild(b);setTimeout(()=>{b.remove();const sp=document.createElement('div');sp.className='splat';document.body.appendChild(sp);setTimeout(()=>sp.remove(),1700);toast('Schneeball! Der Glowbie kichert sich weg.')},600)});
+/* ---- Finale: Abspann ---- */
+const CAST=[['Hummi','als Hummi','hummi'],['L','als L','L'],['M','als M (und GTA-Spieler)','M'],['Timmy','als grummelige Schildkröte','timmy'],['Das Schweinderl','als Rentier wider Willen','pig'],['Der Wärmflaschen-Erpel','als Bademeister','duck'],['Donald','als Saugroboter (hat heute frei)','robo'],['Kurumi','als Gaststar aus der Kruschtel-Kaizen-WG','kurumi'],['Die Glowbies','als grüner Plastikschrott','glow']];
+$('credbtn').addEventListener('click',()=>{const r=$('roll');r.innerHTML='<h3>Glowbies-Adventskalender</h3><p>Ein Weihnachtsfilm aus der WG</p>'+CAST.map(c=>`<svg viewBox="-60 -58 120 104">${D}<g filter="url(#ds)">${F[c[2]](c[2]==='L'||c[2]==='glow'?{hat:1}:{})}</g></svg><p>${c[0]}</p><h4 style="margin-top:0">${c[1]}</h4>`).join('')+'<h4>Gastauftritt</h4><p>Kollege S</p><h4>Ton</h4><p>L mit Metal auf voller Lautstärke</p><h4>Catering</h4><p>Bier, Aperol, Korean-BBQ-Reste aus dem Gefrierfach</p><h4>Kein Glowbie kam bei den Dreharbeiten zu Schaden.</h4><h4>Donald wurde ausreichend geladen.</h4><h3>Frohe Weihnachten!</h3><p style="margin-bottom:60px">★ Ende ★</p>';r.style.animation='none';void r.offsetWidth;r.style.animation='';$('cred').classList.add('show');$('credx').focus()});
+$('credx').addEventListener('click',()=>$('cred').classList.remove('show'));
+$('cvb').addEventListener('click',()=>{const d=new Date();used[cur]=d.getDate()+'.'+(d.getMonth()+1)+'.';save();const c=$('cv');c.classList.add('used');$('cvs').textContent='Eingelöst '+used[cur];burst($('cvb').closest('.coupon'));toast('Gutschein eingelöst! Keine Widerrede.')});
+$('cheat').onclick=()=>{cheat=!cheat;if(!cheat){opened=new Set([...opened].filter(may))}save();render();toast(cheat?'M: „Das ist Schummeln.“ L: „Das ist Vorfreude.“':'Zurück zur ehrlichen Adventszeit.')};
+let rp=0;const rdraw=()=>{const g=DAYS[cur-1].g;$('rdt').textContent=g.t;$('rdp').innerHTML='<p>'+g.x[rp]+'</p>';$('rdn').textContent='Seite '+(rp+1)+' von '+g.x.length;$('rdl').disabled=rp===0;$('rdr').textContent=rp===g.x.length-1?'Ende ✓':'Weiter ›';$('rdp').scrollTop=0};$('cgb').onclick=()=>{rp=0;rdraw();$('rd').classList.add('show');$('rdr').focus()};$('rdc').onclick=()=>$('rd').classList.remove('show');$('rdl').onclick=()=>{if(rp>0){rp--;rdraw()}};$('rdr').onclick=()=>{const n=DAYS[cur-1].g.x.length;if(rp<n-1){rp++;rdraw()}else $('rd').classList.remove('show')};{let sx=null;const pg=$('rdp');pg.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});pg.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;sx=null;if(dx<-50)$('rdr').click();else if(dx>50)$('rdl').click()})}document.addEventListener('contextmenu',e=>e.preventDefault());
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){document.body.insertAdjacentHTML('beforeend',Array.from({length:28},(_,i)=>`<span class="flake" style="left:${(i*37)%100}%;animation-duration:${8+(i%7)}s;animation-delay:-${(i*1.3)%9}s;width:${3+(i%3)*2}px;height:${3+(i%3)*2}px"></span>`).join(''))}
+render();
 }
 </script>
 </body>
-</body></html>
